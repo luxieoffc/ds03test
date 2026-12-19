@@ -88,6 +88,7 @@
   ],
   "tag_elements": {
     "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~Blocks.AIR",
       "~Blocks.STONE#0"
     ]
   },
@@ -95,7 +96,10 @@
   "language_map": {
     "en_us": {
       "block.dstest.dreamygrass": "Dreamy Grass",
-      "subtitles.dreamylandamb": ""
+      "subtitles.dreamylandamb": "",
+      "item.dstest.dream_1": "Dream 1 Portal Igniter",
+      "biome.dstest.whatisthis": "What is this?",
+      "item_group.dstest.ds": "Ds"
     }
   },
   "metadata": {
@@ -104,7 +108,10 @@
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/dstest/DstestMod.java"
+      "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
+      "src/main/java/net/mcreator/dstest/DstestMod.java",
+      "src/main/resources/assets/dstest/sounds.json",
+      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java"
     ]
   },
   "foldersRoot": {
