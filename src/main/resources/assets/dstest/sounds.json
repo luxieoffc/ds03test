@@ -1,0 +1,10 @@
+{
+  "dreamylandamb": {
+    "sounds": [
+      {
+        "name": "dstest:dreamland",
+        "stream": false
+      }
+    ]
+  }
+}

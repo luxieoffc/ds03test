@@ -18,12 +18,22 @@
     }
   ],
   "variable_elements": [],
-  "sound_elements": [],
+  "sound_elements": [
+    {
+      "name": "dreamylandamb",
+      "files": [
+        "dreamland"
+      ],
+      "category": "ambient",
+      "subtitle": ""
+    }
+  ],
   "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "block.dstest.dreamygrass": "Dreamy Grass"
+      "block.dstest.dreamygrass": "Dreamy Grass",
+      "subtitles.dreamylandamb": ""
     }
   },
   "metadata": {
@@ -32,7 +42,9 @@
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/dstest/DstestMod.java"
+      "src/main/java/net/mcreator/dstest/DstestMod.java",
+      "src/main/resources/assets/dstest/sounds.json",
+      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java"
     ]
   },
   "foldersRoot": {

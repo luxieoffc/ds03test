@@ -18,6 +18,7 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
+import net.mcreator.dstest.init.DstestModSounds;
 import net.mcreator.dstest.init.DstestModItems;
 import net.mcreator.dstest.init.DstestModBlocks;
 
@@ -41,6 +42,7 @@ public class DstestMod {
 		// End of user code block mod constructor
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
+		DstestModSounds.REGISTRY.register(modEventBus);
 		DstestModBlocks.REGISTRY.register(modEventBus);
 		DstestModItems.REGISTRY.register(modEventBus);
 		// Start of user code block mod init

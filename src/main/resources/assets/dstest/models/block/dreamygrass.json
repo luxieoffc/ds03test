@@ -2,7 +2,7 @@
   "parent": "block/cube",
   "textures": {
     "down": "minecraft:block/coarse_dirt",
-    "up": "dstest:block/images",
+    "up": "dstest:block/637738224260014681",
     "north": "minecraft:block/coarse_dirt",
     "east": "minecraft:block/dirt",
     "south": "minecraft:block/coarse_dirt",
