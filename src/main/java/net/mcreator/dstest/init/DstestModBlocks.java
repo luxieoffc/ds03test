@@ -1,0 +1,22 @@
+/*
+ *    MCreator note: This file will be REGENERATED on each build.
+ */
+package net.mcreator.dstest.init;
+
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.DeferredBlock;
+
+import net.minecraft.world.level.block.Block;
+
+import net.mcreator.dstest.block.DreamygrassBlock;
+import net.mcreator.dstest.DstestMod;
+
+public class DstestModBlocks {
+	public static final DeferredRegister.Blocks REGISTRY = DeferredRegister.createBlocks(DstestMod.MODID);
+	public static final DeferredBlock<Block> DREAMYGRASS;
+	static {
+		DREAMYGRASS = REGISTRY.register("dreamygrass", DreamygrassBlock::new);
+	}
+	// Start of user code block custom blocks
+	// End of user code block custom blocks
+}
