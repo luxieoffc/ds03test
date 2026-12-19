@@ -1,7 +1,7 @@
 {
   "structures": [
     {
-      "structure": "dstest:dream_01",
+      "structure": "dstest:sdsdsd",
       "weight": 1
     }
   ],
@@ -9,6 +9,6 @@
     "type": "minecraft:random_spread",
     "spacing": 1,
     "separation": 0,
-    "salt": 622667778
+    "salt": 1367127426
   }
 }

@@ -2,7 +2,7 @@
   "_fv": 85,
   "_type": "biome",
   "definition": {
-    "name": "Where",
+    "name": "What",
     "groundBlock": {
       "value": "Blocks.AIR"
     },
@@ -13,7 +13,11 @@
       "value": "Blocks.AIR"
     },
     "airColor": {
-      "value": -3351075,
+      "value": -5122089,
+      "falpha": 0.0
+    },
+    "fogColor": {
+      "value": -9932174,
       "falpha": 0.0
     },
     "ambientSound": {
@@ -34,7 +38,7 @@
       "value": "ASH"
     },
     "particlesProbability": 0.5,
-    "rainingPossibility": 0.0,
+    "rainingPossibility": 0.5,
     "temperature": 0.5,
     "spawnBiome": false,
     "spawnInCaves": false,
@@ -63,7 +67,7 @@
       "min": 0.2,
       "max": 0.9
     },
-    "treesPerChunk": 0,
+    "treesPerChunk": 1,
     "vanillaTreeType": "Default",
     "treeType": 0,
     "minHeight": 7,
@@ -79,7 +83,11 @@
     "treeFruits": {
       "value": ""
     },
-    "defaultFeatures": [],
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer"
+    ],
     "spawnStronghold": false,
     "spawnMineshaft": false,
     "spawnMineshaftMesa": false,

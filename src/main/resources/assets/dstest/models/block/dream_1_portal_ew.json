@@ -1,7 +1,7 @@
 {
   "textures": {
-    "particle": "minecraft:block/rail",
-    "portal": "minecraft:block/rail"
+    "particle": "minecraft:block/lily_pad",
+    "portal": "minecraft:block/lily_pad"
   },
   "elements": [
     {

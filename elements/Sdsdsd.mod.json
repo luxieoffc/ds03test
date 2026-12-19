@@ -2,7 +2,7 @@
   "_fv": 85,
   "_type": "structure",
   "definition": {
-    "structure": "dsadsdsdssddssdsds",
+    "structure": "mmmmeee",
     "projection": "rigid",
     "ignoredBlocks": [
       {
@@ -13,13 +13,7 @@
     "separation": 0,
     "restrictionBiomes": [
       {
-        "value": "CUSTOM:Whatisthis"
-      },
-      {
-        "value": "CUSTOM:Where"
-      },
-      {
-        "value": "CUSTOM:Wh"
+        "value": "CUSTOM:What"
       }
     ],
     "terrainAdaptation": "none",
