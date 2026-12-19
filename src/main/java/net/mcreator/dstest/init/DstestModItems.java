@@ -12,16 +12,13 @@ import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.BlockItem;
 
-import net.mcreator.dstest.item.Dream1Item;
 import net.mcreator.dstest.DstestMod;
 
 public class DstestModItems {
 	public static final DeferredRegister.Items REGISTRY = DeferredRegister.createItems(DstestMod.MODID);
 	public static final DeferredItem<Item> DREAMYGRASS;
-	public static final DeferredItem<Item> DREAM_1;
 	static {
 		DREAMYGRASS = block(DstestModBlocks.DREAMYGRASS, new Item.Properties().rarity(Rarity.EPIC));
-		DREAM_1 = REGISTRY.register("dream_1", Dream1Item::new);
 	}
 
 	// Start of user code block custom items
