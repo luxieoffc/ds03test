@@ -1,7 +1,8 @@
 {
   "block.dstest.dreamygrass": "Dreamy Grass",
   "subtitles.dreamylandamb": "",
-  "item.dstest.dream_1": "Dream 1 Portal Igniter",
   "item_group.dstest.ds": "Ds",
-  "biome.dstest.what": "Wh AT"
+  "biome.dstest.what": "Wh AT",
+  "biome.dstest.wht": "Wht",
+  "item.dstest.dream_1": "Dream 1 Portal Igniter"
 }

@@ -1,0 +1,1 @@
+{"op":"upsert","name":"Ds","type":"tab","registry":"ds","ge":"{\n  \"_fv\": 85,\n  \"_type\": \"tab\",\n  \"definition\": {\n    \"name\": \"Ds\",\n    \"icon\": {\n      \"value\": \"Blocks.LARGE_AMETHYST_BUD\"\n    },\n    \"showSearch\": false\n  }\n}","author":"DESKTOP-MG9B2SO#6965","t":1797711314825,"files":[]}

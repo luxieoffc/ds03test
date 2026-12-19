@@ -2,10 +2,10 @@
   "_fv": 85,
   "_type": "block",
   "definition": {
-    "texture": "minecraft:coarse_dirt",
-    "textureTop": "newdreamlyblocktex",
-    "textureLeft": "minecraft:dirt",
-    "textureFront": "",
+    "texture": "minecraft:bamboo_block",
+    "textureTop": "",
+    "textureLeft": "minecraft:bamboo_block",
+    "textureFront": "minecraft:bamboo_block",
     "textureRight": "",
     "textureBack": "",
     "renderType": 10,
@@ -38,7 +38,7 @@
       }
     ],
     "customProperties": [],
-    "name": "Dreamy Grass",
+    "name": "Dreamygrass",
     "specialInformation": {
       "fixedValue": []
     },
@@ -48,7 +48,7 @@
     "isWaterloggable": false,
     "hasBlockItem": true,
     "maxStackSize": 64,
-    "rarity": "EPIC",
+    "rarity": "COMMON",
     "immuneToFire": false,
     "creativeTabs": [],
     "destroyTool": "Not specified",
@@ -113,7 +113,7 @@
     "luminance": {
       "fixedValue": 0.0
     },
-    "unbreakable": true,
+    "unbreakable": false,
     "vanillaToolTier": "NONE",
     "isBonemealable": false,
     "sensitiveToVibration": false,

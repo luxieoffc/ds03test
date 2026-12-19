@@ -8,7 +8,6 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredHolder;
 
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.BlockItem;
 
@@ -20,7 +19,7 @@ public class DstestModItems {
 	public static final DeferredItem<Item> DREAMYGRASS;
 	public static final DeferredItem<Item> DREAM_1;
 	static {
-		DREAMYGRASS = block(DstestModBlocks.DREAMYGRASS, new Item.Properties().rarity(Rarity.EPIC));
+		DREAMYGRASS = block(DstestModBlocks.DREAMYGRASS);
 		DREAM_1 = REGISTRY.register("dream_1", Dream1Item::new);
 	}
 

@@ -4,7 +4,7 @@
   "definition": {
     "biomesInDimension": [
       {
-        "value": "CUSTOM:WhAT"
+        "value": "CUSTOM:Wht"
       }
     ],
     "biomesInDimensionCaves": [],
@@ -15,11 +15,11 @@
     "fluidBlock": {
       "value": "Blocks.AIR"
     },
-    "seaLevel": 0,
+    "seaLevel": 63,
     "generateOreVeins": true,
     "generateAquifers": true,
-    "horizontalNoiseSize": 2,
-    "verticalNoiseSize": 1,
+    "horizontalNoiseSize": 1,
+    "verticalNoiseSize": 2,
     "defaultEffects": "overworld",
     "useCustomEffects": true,
     "hasClouds": true,
@@ -43,12 +43,12 @@
     "maxMonsterSpawnLightLimit": 7,
     "monsterSpawnBlockLightLimit": 0,
     "portalFrame": {
-      "value": "Blocks.TNT"
+      "value": "Blocks.RAW_GOLD_BLOCK"
     },
     "portalParticles": {
       "value": "PORTAL"
     },
-    "portalLuminance": 0,
+    "portalLuminance": 2,
     "portalSound": {
       "value": "block.portal.ambient"
     },
@@ -64,7 +64,7 @@
       }
     ],
     "texture": "minecraft:amethyst_shard",
-    "portalTexture": "minecraft:lily_pad",
+    "portalTexture": "minecraft:campfire_fire",
     "enablePortal": true
   }
 }

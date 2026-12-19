@@ -8,11 +8,11 @@
       "registry_name": "dreamygrass",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json",
-          "src/main/resources/assets/dstest/models/block/dreamygrass.json",
-          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
-          "src/main/resources/assets/dstest/blockstates/dreamygrass.json",
-          "src/main/resources/assets/dstest/models/item/dreamygrass.json"
+          "src/main/java/net/mcreator/testds/block/DreamygrassBlock.java",
+          "src/main/resources/data/testds/loot_table/blocks/dreamygrass.json",
+          "src/main/resources/assets/testds/models/block/dreamygrass.json",
+          "src/main/resources/assets/testds/models/item/dreamygrass.json",
+          "src/main/resources/assets/testds/blockstates/dreamygrass.json"
         ]
       }
     },
@@ -30,7 +30,7 @@
       "name": "Dream1",
       "type": "dimension",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "dream_1",
       "metadata": {
         "files": [
@@ -49,14 +49,14 @@
       }
     },
     {
-      "name": "WhAT",
+      "name": "Wht",
       "type": "biome",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "wh_at",
+      "registry_name": "wht",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/worldgen/biome/wh_at.json"
+          "src/main/resources/data/dstest/worldgen/biome/wht.json"
         ]
       }
     }
@@ -75,9 +75,8 @@
   "tag_elements": {
     "BLOCKS:minecraft:overworld_carver_replaceables": [
       "~CUSTOM:Dreamygrass",
-      "~Blocks.LIGHT",
-      "~Blocks.AIR",
-      "~Blocks.STONE#0"
+      "~Blocks.DIRT#0",
+      "~Blocks.GRASS"
     ]
   },
   "tab_element_order": {},
@@ -85,21 +84,26 @@
     "en_us": {
       "block.dstest.dreamygrass": "Dreamy Grass",
       "subtitles.dreamylandamb": "",
-      "item.dstest.dream_1": "Dream 1 Portal Igniter",
       "item_group.dstest.ds": "Ds",
-      "biome.dstest.what": "Wh AT"
+      "biome.dstest.what": "Wh AT",
+      "biome.dstest.wht": "Wht",
+      "item.dstest.dream_1": "Dream 1 Portal Igniter"
     }
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/dstest/mixin/NoiseGeneratorSettingsMixin.java",
+      "src/main/java/net/mcreator/dstest/init/DstestModBiomes.java",
       "src/main/java/net/mcreator/dstest/init/DstestModBlocks.java",
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
-      "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
       "src/main/java/net/mcreator/dstest/DstestMod.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/dstest.mixins.json",
+      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
       "src/main/resources/assets/dstest/sounds.json",
-      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java"
+      "src/main/resources/pack.mcmeta"
     ]
   },
   "foldersRoot": {

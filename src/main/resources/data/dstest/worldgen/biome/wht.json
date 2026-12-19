@@ -1,12 +1,12 @@
 {
-  "has_precipitation": false,
+  "has_precipitation": true,
   "temperature": 0.5,
-  "downfall": 0,
+  "downfall": 0.5,
   "effects": {
     "foliage_color": 10387789,
     "grass_color": 9470285,
-    "sky_color": -3937044,
-    "fog_color": -7036254,
+    "sky_color": -3675158,
+    "fog_color": -5522501,
     "water_color": 4159204,
     "water_fog_color": 329011
   },
