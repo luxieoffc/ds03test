@@ -38,12 +38,19 @@
       "subtitle": ""
     }
   ],
-  "tag_elements": {},
+  "tag_elements": {
+    "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~Blocks.AIR",
+      "~Blocks.STONE#0"
+    ]
+  },
   "tab_element_order": {},
   "language_map": {
     "en_us": {
       "block.dstest.dreamygrass": "Dreamy Grass",
       "subtitles.dreamylandamb": "",
+      "item.dstest.dream_1": "Dream 1 Portal Igniter",
+      "biome.dstest.whatisthis": "What is this?",
       "item_group.dstest.ds": "Ds"
     }
   },
