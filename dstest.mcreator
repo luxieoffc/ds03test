@@ -8,11 +8,11 @@
       "registry_name": "dreamygrass",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json",
-          "src/main/resources/assets/dstest/models/block/dreamygrass.json",
-          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
+          "src/main/resources/assets/dstest/models/item/dreamygrass.json",
           "src/main/resources/assets/dstest/blockstates/dreamygrass.json",
-          "src/main/resources/assets/dstest/models/item/dreamygrass.json"
+          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
+          "src/main/resources/assets/dstest/models/block/dreamygrass.json",
+          "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json"
         ]
       }
     },
@@ -24,17 +24,17 @@
       "registry_name": "dream_1",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dstest/blockstates/dream_1_portal.json",
           "src/main/java/net/mcreator/dstest/world/dimension/Dream1Dimension.java",
-          "src/main/java/net/mcreator/dstest/world/teleporter/Dream1PortalShape.java",
-          "src/main/resources/assets/dstest/models/item/dream_1.json",
-          "src/main/java/net/mcreator/dstest/block/Dream1PortalBlock.java",
-          "src/main/java/net/mcreator/dstest/item/Dream1Item.java",
           "src/main/resources/assets/dstest/models/block/dream_1_portal_ns.json",
-          "src/main/resources/data/dstest/dimension/dream_1.json",
+          "src/main/java/net/mcreator/dstest/block/Dream1PortalBlock.java",
+          "src/main/java/net/mcreator/dstest/world/teleporter/Dream1Teleporter.java",
           "src/main/resources/assets/dstest/models/block/dream_1_portal_ew.json",
+          "src/main/resources/assets/dstest/models/item/dream_1.json",
+          "src/main/java/net/mcreator/dstest/world/teleporter/Dream1PortalShape.java",
           "src/main/resources/data/dstest/dimension_type/dream_1.json",
-          "src/main/java/net/mcreator/dstest/world/teleporter/Dream1Teleporter.java"
+          "src/main/java/net/mcreator/dstest/item/Dream1Item.java",
+          "src/main/resources/data/dstest/dimension/dream_1.json",
+          "src/main/resources/assets/dstest/blockstates/dream_1_portal.json"
         ]
       }
     },
@@ -58,9 +58,9 @@
       "registry_name": "sdfsddssd",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/worldgen/template_pool/sdfsddssd.json",
           "src/main/resources/data/dstest/worldgen/structure_set/sdfsddssd.json",
-          "src/main/resources/data/dstest/worldgen/structure/sdfsddssd.json"
+          "src/main/resources/data/dstest/worldgen/structure/sdfsddssd.json",
+          "src/main/resources/data/dstest/worldgen/template_pool/sdfsddssd.json"
         ]
       }
     },
@@ -88,6 +88,7 @@
   ],
   "tag_elements": {
     "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~Blocks.AIR",
       "~Blocks.STONE#0"
     ]
   },
@@ -95,16 +96,22 @@
   "language_map": {
     "en_us": {
       "block.dstest.dreamygrass": "Dreamy Grass",
-      "subtitles.dreamylandamb": ""
+      "subtitles.dreamylandamb": "",
+      "item.dstest.dream_1": "Dream 1 Portal Igniter",
+      "biome.dstest.whatisthis": "What is this?",
+      "item_group.dstest.ds": "Ds"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/dstest/init/DstestModBlocks.java",
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
+      "src/main/java/net/mcreator/dstest/DstestMod.java",
+      "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/dstest/DstestMod.java"
+      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
+      "src/main/resources/assets/dstest/sounds.json",
+      "src/main/resources/pack.mcmeta"
     ]
   },
   "foldersRoot": {

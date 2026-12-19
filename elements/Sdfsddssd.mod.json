@@ -9,7 +9,7 @@
         "value": "Blocks.STRUCTURE_BLOCK"
       }
     ],
-    "spacing": 5,
+    "spacing": 1,
     "separation": 0,
     "restrictionBiomes": [
       {
