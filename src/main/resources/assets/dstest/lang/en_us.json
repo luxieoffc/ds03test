@@ -1,3 +1,6 @@
 {
-  "block.dstest.dreamygrass": "Dreamy Grass"
+  "block.dstest.dreamygrass": "Dreamy Grass",
+  "biome.dstest.whatisthis": "What is this?",
+  "item_group.dstest.ds": "Ds",
+  "item.dstest.dream_1": "Dream 1 Portal Igniter"
 }
