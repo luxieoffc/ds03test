@@ -8,11 +8,11 @@
       "registry_name": "dreamygrass",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dstest/models/item/dreamygrass.json",
-          "src/main/resources/assets/dstest/blockstates/dreamygrass.json",
-          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
+          "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json",
           "src/main/resources/assets/dstest/models/block/dreamygrass.json",
-          "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json"
+          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
+          "src/main/resources/assets/dstest/blockstates/dreamygrass.json",
+          "src/main/resources/assets/dstest/models/item/dreamygrass.json"
         ]
       }
     },
@@ -30,7 +30,7 @@
       "name": "Dream1",
       "type": "dimension",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "dream_1",
       "metadata": {
         "files": [
@@ -73,7 +73,12 @@
     }
   ],
   "tag_elements": {
-    "BLOCKS:minecraft:overworld_carver_replaceables": []
+    "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~CUSTOM:Dreamygrass",
+      "~Blocks.LIGHT",
+      "~Blocks.AIR",
+      "~Blocks.STONE#0"
+    ]
   },
   "tab_element_order": {},
   "language_map": {
@@ -82,7 +87,7 @@
       "subtitles.dreamylandamb": "",
       "item.dstest.dream_1": "Dream 1 Portal Igniter",
       "item_group.dstest.ds": "Ds",
-      "biome.dstest.wh_at": "Wh AT"
+      "biome.dstest.what": "Wh AT"
     }
   },
   "metadata": {
