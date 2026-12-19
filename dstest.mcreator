@@ -49,54 +49,30 @@
       }
     },
     {
-      "name": "Whatisthis",
-      "type": "biome",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "whatisthis",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/dstest/worldgen/placed_feature/whatisthis_tree.json",
-          "src/main/resources/data/dstest/worldgen/biome/whatisthis.json",
-          "src/main/resources/data/dstest/worldgen/configured_feature/whatisthis_tree.json"
-        ]
-      }
-    },
-    {
-      "name": "Dream01",
+      "name": "Sdsdsd",
       "type": "structure",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "dream_01",
+      "registry_name": "sdsdsd",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/worldgen/template_pool/dream_01.json",
-          "src/main/resources/data/dstest/worldgen/structure_set/dream_01.json",
-          "src/main/resources/data/dstest/worldgen/structure/dream_01.json"
+          "src/main/resources/data/dstest/worldgen/structure/sdsdsd.json",
+          "src/main/resources/data/dstest/worldgen/template_pool/sdsdsd.json",
+          "src/main/resources/data/dstest/worldgen/structure_set/sdsdsd.json"
         ]
       }
     },
     {
-      "name": "Wh",
+      "name": "What",
       "type": "biome",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "wh",
+      "registry_name": "what",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/worldgen/biome/wh.json"
-        ]
-      }
-    },
-    {
-      "name": "Where",
-      "type": "biome",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "where",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/dstest/worldgen/biome/where.json"
+          "src/main/resources/data/dstest/worldgen/placed_feature/what_tree.json",
+          "src/main/resources/data/dstest/worldgen/biome/what.json",
+          "src/main/resources/data/dstest/worldgen/configured_feature/what_tree.json"
         ]
       }
     }
@@ -123,7 +99,6 @@
       "block.dstest.dreamygrass": "Dreamy Grass",
       "subtitles.dreamylandamb": "",
       "item.dstest.dream_1": "Dream 1 Portal Igniter",
-      "biome.dstest.whatisthis": "What is this?",
       "item_group.dstest.ds": "Ds"
     }
   },
@@ -133,10 +108,7 @@
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
-      "src/main/java/net/mcreator/dstest/DstestMod.java",
-      "src/main/resources/assets/dstest/sounds.json",
-      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java"
+      "src/main/java/net/mcreator/dstest/DstestMod.java"
     ]
   },
   "foldersRoot": {

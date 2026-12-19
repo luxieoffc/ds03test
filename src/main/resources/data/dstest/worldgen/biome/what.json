@@ -1,12 +1,12 @@
 {
-  "has_precipitation": false,
+  "has_precipitation": true,
   "temperature": 0.5,
-  "downfall": 0,
+  "downfall": 0.5,
   "effects": {
     "foliage_color": 10387789,
     "grass_color": 9470285,
-    "sky_color": -6049616,
-    "fog_color": 12638463,
+    "sky_color": -5122089,
+    "fog_color": -9932174,
     "water_color": 4159204,
     "water_fog_color": 329011
   },
@@ -58,7 +58,9 @@
     ],
     [],
     [],
-    [],
+    [
+      "dstest:what_tree"
+    ],
     [
       "minecraft:freeze_top_layer"
     ]

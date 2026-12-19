@@ -4,52 +4,46 @@
   "definition": {
     "biomesInDimension": [
       {
-        "value": "CUSTOM:Whatisthis"
-      },
-      {
-        "value": "CUSTOM:Where"
-      },
-      {
-        "value": "CUSTOM:Wh"
+        "value": "CUSTOM:What"
       }
     ],
     "biomesInDimensionCaves": [],
     "worldGenType": "End like gen",
     "mainFillerBlock": {
-      "value": "Blocks.STONE#0"
+      "value": "Blocks.LIGHT"
     },
     "fluidBlock": {
-      "value": "Blocks.STONE#0"
+      "value": "Blocks.LIGHT"
     },
     "seaLevel": 0,
     "generateOreVeins": true,
     "generateAquifers": true,
-    "horizontalNoiseSize": 4,
+    "horizontalNoiseSize": 2,
     "verticalNoiseSize": 1,
     "defaultEffects": "overworld",
     "useCustomEffects": true,
-    "hasClouds": false,
+    "hasClouds": true,
     "cloudHeight": 192,
     "skyType": "NONE",
     "sunHeightAffectsFog": false,
     "canRespawnHere": false,
     "hasFog": false,
     "ambientLight": 0.0,
-    "doesWaterVaporize": true,
-    "hasFixedTime": true,
+    "doesWaterVaporize": false,
+    "hasFixedTime": false,
     "fixedTimeValue": 0,
     "coordinateScale": 1.0,
     "infiniburnTag": "minecraft:infiniburn_overworld",
-    "bedWorks": false,
+    "bedWorks": true,
     "hasSkyLight": true,
-    "imitateOverworldBehaviour": false,
+    "imitateOverworldBehaviour": true,
     "piglinSafe": false,
     "hasRaids": true,
     "minMonsterSpawnLightLimit": 0,
     "maxMonsterSpawnLightLimit": 7,
     "monsterSpawnBlockLightLimit": 0,
     "portalFrame": {
-      "value": "Blocks.RAW_GOLD_BLOCK"
+      "value": "Blocks.TNT"
     },
     "portalParticles": {
       "value": "PORTAL"
@@ -66,11 +60,11 @@
     },
     "creativeTabs": [
       {
-        "value": "TOOLS"
+        "value": "CUSTOM:Ds"
       }
     ],
     "texture": "minecraft:amethyst_shard",
-    "portalTexture": "minecraft:rail",
+    "portalTexture": "minecraft:lily_pad",
     "enablePortal": true
   }
 }
