@@ -1,13 +1,13 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "minecraft:block/coarse_dirt",
+    "down": "minecraft:block/dirt",
     "up": "dstest:block/newdreamlyblocktex",
-    "north": "minecraft:block/coarse_dirt",
+    "north": "minecraft:block/dirt",
     "east": "minecraft:block/dirt",
-    "south": "minecraft:block/coarse_dirt",
-    "west": "minecraft:block/coarse_dirt",
-    "particle": "minecraft:block/coarse_dirt"
+    "south": "minecraft:block/dirt",
+    "west": "minecraft:block/dirt",
+    "particle": "minecraft:block/dirt"
   },
   "render_type": "solid"
 }

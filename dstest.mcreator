@@ -8,11 +8,11 @@
       "registry_name": "dreamygrass",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/testds/block/DreamygrassBlock.java",
-          "src/main/resources/data/testds/loot_table/blocks/dreamygrass.json",
-          "src/main/resources/assets/testds/models/block/dreamygrass.json",
-          "src/main/resources/assets/testds/models/item/dreamygrass.json",
-          "src/main/resources/assets/testds/blockstates/dreamygrass.json"
+          "src/main/resources/assets/dstest/models/item/dreamygrass.json",
+          "src/main/resources/assets/dstest/blockstates/dreamygrass.json",
+          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
+          "src/main/resources/assets/dstest/models/block/dreamygrass.json",
+          "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json"
         ]
       }
     },
@@ -52,7 +52,7 @@
       "name": "Wht",
       "type": "biome",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "wht",
       "metadata": {
         "files": [
@@ -82,7 +82,7 @@
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "block.dstest.dreamygrass": "Dreamy Grass",
+      "block.dstest.dreamygrass": "Dreamygrass",
       "subtitles.dreamylandamb": "",
       "item_group.dstest.ds": "Ds",
       "biome.dstest.what": "Wh AT",

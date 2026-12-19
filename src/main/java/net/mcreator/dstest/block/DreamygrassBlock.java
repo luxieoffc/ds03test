@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.Block;
 
 public class DreamygrassBlock extends Block {
 	public DreamygrassBlock() {
-		super(BlockBehaviour.Properties.of().sound(SoundType.GRAVEL).strength(-1, 3600000));
+		super(BlockBehaviour.Properties.of().sound(SoundType.GRAVEL).strength(1f, 10f));
 	}
 }
