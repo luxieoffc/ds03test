@@ -27,10 +27,18 @@
       "aquifers_enabled": false,
       "ore_veins_enabled": false,
       "default_block": {
-        "Name": "minecraft:stone"
+        "Name": "minecraft:light",
+        "Properties": {
+          "level": "15",
+          "waterlogged": "false"
+        }
       },
       "default_fluid": {
-        "Name": "minecraft:stone"
+        "Name": "minecraft:light",
+        "Properties": {
+          "level": "15",
+          "waterlogged": "false"
+        }
       },
       "spawn_target": [],
       "noise": {

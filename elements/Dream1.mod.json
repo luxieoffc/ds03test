@@ -10,10 +10,10 @@
     "biomesInDimensionCaves": [],
     "worldGenType": "End like gen",
     "mainFillerBlock": {
-      "value": "Blocks.STONE#0"
+      "value": "Blocks.LIGHT"
     },
     "fluidBlock": {
-      "value": "Blocks.STONE#0"
+      "value": "Blocks.LIGHT"
     },
     "seaLevel": 0,
     "generateOreVeins": true,
