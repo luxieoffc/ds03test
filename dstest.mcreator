@@ -27,16 +27,24 @@
       }
     },
     {
-      "name": "What",
-      "type": "biome",
+      "name": "Dream1",
+      "type": "dimension",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "what",
+      "registry_name": "dream_1",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/worldgen/placed_feature/what_tree.json",
-          "src/main/resources/data/dstest/worldgen/configured_feature/what_tree.json",
-          "src/main/resources/data/dstest/worldgen/biome/what.json"
+          "src/main/resources/assets/dstest/blockstates/dream_1_portal.json",
+          "src/main/java/net/mcreator/dstest/world/dimension/Dream1Dimension.java",
+          "src/main/java/net/mcreator/dstest/world/teleporter/Dream1PortalShape.java",
+          "src/main/resources/assets/dstest/models/item/dream_1.json",
+          "src/main/java/net/mcreator/dstest/block/Dream1PortalBlock.java",
+          "src/main/java/net/mcreator/dstest/item/Dream1Item.java",
+          "src/main/resources/assets/dstest/models/block/dream_1_portal_ns.json",
+          "src/main/resources/data/dstest/dimension/dream_1.json",
+          "src/main/resources/assets/dstest/models/block/dream_1_portal_ew.json",
+          "src/main/resources/data/dstest/dimension_type/dream_1.json",
+          "src/main/java/net/mcreator/dstest/world/teleporter/Dream1Teleporter.java"
         ]
       }
     },
@@ -55,24 +63,16 @@
       }
     },
     {
-      "name": "Dream1",
-      "type": "dimension",
+      "name": "What",
+      "type": "biome",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "dream_1",
+      "registry_name": "what",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/dstest/world/dimension/Dream1Dimension.java",
-          "src/main/resources/assets/dstest/models/block/dream_1_portal_ns.json",
-          "src/main/java/net/mcreator/dstest/block/Dream1PortalBlock.java",
-          "src/main/java/net/mcreator/dstest/world/teleporter/Dream1Teleporter.java",
-          "src/main/resources/assets/dstest/models/block/dream_1_portal_ew.json",
-          "src/main/resources/assets/dstest/models/item/dream_1.json",
-          "src/main/java/net/mcreator/dstest/world/teleporter/Dream1PortalShape.java",
-          "src/main/resources/data/dstest/dimension_type/dream_1.json",
-          "src/main/java/net/mcreator/dstest/item/Dream1Item.java",
-          "src/main/resources/data/dstest/dimension/dream_1.json",
-          "src/main/resources/assets/dstest/blockstates/dream_1_portal.json"
+          "src/main/resources/data/dstest/worldgen/placed_feature/what_tree.json",
+          "src/main/resources/data/dstest/worldgen/configured_feature/what_tree.json",
+          "src/main/resources/data/dstest/worldgen/biome/what.json"
         ]
       }
     }
@@ -90,8 +90,7 @@
   ],
   "tag_elements": {
     "BLOCKS:minecraft:overworld_carver_replaceables": [
-      "~Blocks.STONE#0",
-      "~Blocks.AIR"
+      "~Blocks.STONE#0"
     ]
   },
   "tab_element_order": {},
@@ -99,9 +98,8 @@
     "en_us": {
       "block.dstest.dreamygrass": "Dreamy Grass",
       "subtitles.dreamylandamb": "",
-      "item_group.dstest.ds": "Ds",
-      "biome.dstest.what": "What",
-      "item.dstest.dream_1": "Dream 1 Portal Igniter"
+      "item.dstest.dream_1": "Dream 1 Portal Igniter",
+      "item_group.dstest.ds": "Ds"
     }
   },
   "metadata": {
