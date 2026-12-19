@@ -1,8 +1,4 @@
 {
   "replace": false,
-  "values": [
-    "minecraft:stone",
-    "minecraft:air",
-    "minecraft:light"
-  ]
+  "values": []
 }

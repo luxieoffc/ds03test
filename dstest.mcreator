@@ -8,11 +8,11 @@
       "registry_name": "dreamygrass",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json",
-          "src/main/resources/assets/dstest/models/block/dreamygrass.json",
-          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
+          "src/main/resources/assets/dstest/models/item/dreamygrass.json",
           "src/main/resources/assets/dstest/blockstates/dreamygrass.json",
-          "src/main/resources/assets/dstest/models/item/dreamygrass.json"
+          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
+          "src/main/resources/assets/dstest/models/block/dreamygrass.json",
+          "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json"
         ]
       }
     },
@@ -30,7 +30,7 @@
       "name": "Dream1",
       "type": "dimension",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "dream_1",
       "metadata": {
         "files": [
@@ -49,30 +49,14 @@
       }
     },
     {
-      "name": "Sdsdsd",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "sdsdsd",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/dstest/worldgen/structure_set/sdsdsd.json",
-          "src/main/resources/data/dstest/worldgen/structure/sdsdsd.json",
-          "src/main/resources/data/dstest/worldgen/template_pool/sdsdsd.json"
-        ]
-      }
-    },
-    {
-      "name": "What",
+      "name": "WhAT",
       "type": "biome",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "what",
+      "registry_name": "wh_at",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/worldgen/placed_feature/what_tree.json",
-          "src/main/resources/data/dstest/worldgen/configured_feature/what_tree.json",
-          "src/main/resources/data/dstest/worldgen/biome/what.json"
+          "src/main/resources/data/dstest/worldgen/biome/wh_at.json"
         ]
       }
     }
@@ -89,11 +73,7 @@
     }
   ],
   "tag_elements": {
-    "BLOCKS:minecraft:overworld_carver_replaceables": [
-      "~Blocks.LIGHT",
-      "~Blocks.AIR",
-      "~Blocks.STONE#0"
-    ]
+    "BLOCKS:minecraft:overworld_carver_replaceables": []
   },
   "tab_element_order": {},
   "language_map": {
@@ -102,7 +82,7 @@
       "subtitles.dreamylandamb": "",
       "item.dstest.dream_1": "Dream 1 Portal Igniter",
       "item_group.dstest.ds": "Ds",
-      "biome.dstest.what": "What"
+      "biome.dstest.wh_at": "Wh AT"
     }
   },
   "metadata": {

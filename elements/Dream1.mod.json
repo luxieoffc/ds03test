@@ -4,16 +4,16 @@
   "definition": {
     "biomesInDimension": [
       {
-        "value": "CUSTOM:What"
+        "value": "CUSTOM:WhAT"
       }
     ],
     "biomesInDimensionCaves": [],
-    "worldGenType": "End like gen",
+    "worldGenType": "Normal world gen",
     "mainFillerBlock": {
-      "value": "Blocks.LIGHT"
+      "value": "CUSTOM:Dreamygrass"
     },
     "fluidBlock": {
-      "value": "Blocks.LIGHT"
+      "value": "Blocks.AIR"
     },
     "seaLevel": 0,
     "generateOreVeins": true,
