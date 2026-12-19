@@ -13,7 +13,7 @@
       "value": "Blocks.STONE#0"
     },
     "fluidBlock": {
-      "value": "Blocks.AIR"
+      "value": "Blocks.STONE#0"
     },
     "seaLevel": 0,
     "generateOreVeins": true,
