@@ -75,6 +75,30 @@
           "src/main/resources/assets/dstest/blockstates/dream_1_portal.json"
         ]
       }
+    },
+    {
+      "name": "Where",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "where",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/worldgen/biome/where.json"
+        ]
+      }
+    },
+    {
+      "name": "Wh",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wh",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/worldgen/biome/wh.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -101,7 +125,9 @@
       "subtitles.dreamylandamb": "",
       "item.dstest.dream_1": "Dream 1 Portal Igniter",
       "biome.dstest.whatisthis": "What is this?",
-      "item_group.dstest.ds": "Ds"
+      "item_group.dstest.ds": "Ds",
+      "biome.dstest.where": "Where",
+      "biome.dstest.wh": "Wh"
     }
   },
   "metadata": {
