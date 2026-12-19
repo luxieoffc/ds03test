@@ -29,7 +29,7 @@
     {
       "name": "Dream1",
       "type": "dimension",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "dream_1",
       "metadata": {
@@ -75,6 +75,30 @@
           "src/main/resources/data/dstest/worldgen/structure/dream_01.json"
         ]
       }
+    },
+    {
+      "name": "Wh",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wh",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/worldgen/biome/wh.json"
+        ]
+      }
+    },
+    {
+      "name": "Where",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "where",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/worldgen/biome/where.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -109,10 +133,7 @@
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
-      "src/main/java/net/mcreator/dstest/DstestMod.java",
-      "src/main/resources/assets/dstest/sounds.json",
-      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java"
+      "src/main/java/net/mcreator/dstest/DstestMod.java"
     ]
   },
   "foldersRoot": {

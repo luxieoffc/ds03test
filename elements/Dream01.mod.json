@@ -14,6 +14,12 @@
     "restrictionBiomes": [
       {
         "value": "CUSTOM:Whatisthis"
+      },
+      {
+        "value": "CUSTOM:Where"
+      },
+      {
+        "value": "CUSTOM:Wh"
       }
     ],
     "terrainAdaptation": "none",

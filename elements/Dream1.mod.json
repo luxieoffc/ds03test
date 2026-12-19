@@ -5,6 +5,12 @@
     "biomesInDimension": [
       {
         "value": "CUSTOM:Whatisthis"
+      },
+      {
+        "value": "CUSTOM:Where"
+      },
+      {
+        "value": "CUSTOM:Wh"
       }
     ],
     "biomesInDimensionCaves": [],
@@ -18,11 +24,11 @@
     "seaLevel": 0,
     "generateOreVeins": true,
     "generateAquifers": true,
-    "horizontalNoiseSize": 2,
+    "horizontalNoiseSize": 4,
     "verticalNoiseSize": 1,
     "defaultEffects": "overworld",
     "useCustomEffects": true,
-    "hasClouds": true,
+    "hasClouds": false,
     "cloudHeight": 192,
     "skyType": "NONE",
     "sunHeightAffectsFog": false,
@@ -30,7 +36,7 @@
     "hasFog": false,
     "ambientLight": 0.0,
     "doesWaterVaporize": true,
-    "hasFixedTime": false,
+    "hasFixedTime": true,
     "fixedTimeValue": 0,
     "coordinateScale": 1.0,
     "infiniburnTag": "minecraft:infiniburn_overworld",

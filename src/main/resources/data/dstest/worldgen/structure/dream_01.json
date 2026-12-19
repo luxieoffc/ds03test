@@ -10,6 +10,10 @@
     "absolute": 0
   },
   "project_start_to_heightmap": "WORLD_SURFACE_WG",
-  "biomes": "dstest:deleted_mod_element",
+  "biomes": [
+    "dstest:whatisthis",
+    "dstest:where",
+    "dstest:wh"
+  ],
   "use_expansion_hack": false
 }
