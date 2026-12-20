@@ -98,6 +98,10 @@
       "metadata": {
         "dependencies": [
           {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
             "name": "entity",
             "type": "entity"
           },
@@ -112,10 +116,26 @@
           {
             "name": "z",
             "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
           }
         ],
         "files": [
           "src/main/java/net/mcreator/dstest/procedures/DreamsProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Firstdreamever",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "firstdreamever",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/advancement/firstdreamever.json"
         ]
       }
     }
@@ -141,7 +161,9 @@
       "biome.dstest.what": "Wh AT",
       "biome.dstest.wht": "Wht",
       "item.dstest.dream_1": "Dream 1 Portal Igniter",
-      "block.dstest.dreamyflowerr": "Dreamyflowerr"
+      "block.dstest.dreamyflowerr": "Dreamyflowerr",
+      "advancements.firstdreamever.descr": "your first dream ever",
+      "advancements.firstdreamever.title": "am i dreaming?"
     }
   },
   "metadata": {
@@ -169,8 +191,9 @@
   "workspaceSettings": {
     "modid": "dstest",
     "modName": "ds03test",
-    "version": "1.0.0",
-    "author": "MCreator",
+    "version": "6.6.7",
+    "description": "АЙ АЙ АААЙ АААААЙ",
+    "author": "Some idiots",
     "websiteURL": "https://mcreator.net",
     "license": "Not specified",
     "serverSideOnly": false,
@@ -179,7 +202,7 @@
     "dependants": [],
     "mcreatorDependencies": [],
     "currentGenerator": "neoforge-1.21.1",
-    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "credits": "sobaka",
     "modElementsPackage": "net.mcreator.dstest"
   },
   "mcreatorVersion": 202600114619

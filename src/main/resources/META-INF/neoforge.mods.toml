@@ -4,11 +4,12 @@ license="Not specified"
 
 [[mods]]
 modId="dstest"
-version="1.0.0"
+version="6.6.7"
 displayName="ds03test"
 displayURL="https://mcreator.net"
-credits="Created using mod maker MCreator - https://mcreator.net/about"
-authors="MCreator"
+credits="sobaka"
+authors="Some idiots"
+description="\u0410\u0419 \u0410\u0419 \u0410\u0410\u0410\u0419 \u0410\u0410\u0410\u0410\u0410\u0419"
 
 # Start of user code block mod configuration
 # End of user code block mod configuration

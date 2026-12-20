@@ -5,5 +5,7 @@
   "biome.dstest.what": "Wh AT",
   "biome.dstest.wht": "Wht",
   "item.dstest.dream_1": "Dream 1 Portal Igniter",
-  "block.dstest.dreamyflowerr": "Dreamyflowerr"
+  "block.dstest.dreamyflowerr": "Dreamyflowerr",
+  "advancements.firstdreamever.descr": "your first dream ever",
+  "advancements.firstdreamever.title": "am i dreaming?"
 }
