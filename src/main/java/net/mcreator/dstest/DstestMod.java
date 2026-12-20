@@ -20,6 +20,7 @@ import net.minecraft.network.FriendlyByteBuf;
 
 import net.mcreator.dstest.init.DstestModTabs;
 import net.mcreator.dstest.init.DstestModSounds;
+import net.mcreator.dstest.init.DstestModParticleTypes;
 import net.mcreator.dstest.init.DstestModItems;
 import net.mcreator.dstest.init.DstestModBlocks;
 
@@ -47,6 +48,7 @@ public class DstestMod {
 		DstestModBlocks.REGISTRY.register(modEventBus);
 		DstestModItems.REGISTRY.register(modEventBus);
 		DstestModTabs.REGISTRY.register(modEventBus);
+		DstestModParticleTypes.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

@@ -38,7 +38,7 @@
       }
     ],
     "customProperties": [],
-    "name": "Dreamygrass",
+    "name": "Dreamy grass",
     "specialInformation": {
       "fixedValue": []
     },
@@ -50,7 +50,11 @@
     "maxStackSize": 64,
     "rarity": "COMMON",
     "immuneToFire": false,
-    "creativeTabs": [],
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:Ds"
+      }
+    ],
     "destroyTool": "Not specified",
     "customDrop": {
       "value": ""
@@ -61,7 +65,7 @@
     "useLootTableForDrops": false,
     "requiresCorrectTool": false,
     "enchantPowerBonus": 0.0,
-    "plantsGrowOn": false,
+    "plantsGrowOn": true,
     "canRedstoneConnect": false,
     "hasCustomOpacity": false,
     "lightOpacity": 15,
@@ -111,9 +115,9 @@
       "value": ""
     },
     "luminance": {
-      "fixedValue": 0.0
+      "fixedValue": 2.0
     },
-    "unbreakable": false,
+    "unbreakable": true,
     "vanillaToolTier": "NONE",
     "isBonemealable": false,
     "sensitiveToVibration": false,

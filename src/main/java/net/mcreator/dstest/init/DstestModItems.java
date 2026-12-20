@@ -19,11 +19,11 @@ public class DstestModItems {
 	public static final DeferredRegister.Items REGISTRY = DeferredRegister.createItems(DstestMod.MODID);
 	public static final DeferredItem<Item> DREAMYGRASS;
 	public static final DeferredItem<Item> DREAM_1;
-	public static final DeferredItem<Item> DREAMYFLOWER;
+	public static final DeferredItem<Item> DREAMYFLOWERR;
 	static {
 		DREAMYGRASS = block(DstestModBlocks.DREAMYGRASS);
 		DREAM_1 = REGISTRY.register("dream_1", Dream1Item::new);
-		DREAMYFLOWER = block(DstestModBlocks.DREAMYFLOWER, new Item.Properties().rarity(Rarity.RARE));
+		DREAMYFLOWERR = block(DstestModBlocks.DREAMYFLOWERR, new Item.Properties().rarity(Rarity.RARE));
 	}
 
 	// Start of user code block custom items

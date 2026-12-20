@@ -1,6 +1,6 @@
 {
   "type": "minecraft:block",
-  "random_sequence": "dstest:blocks/dreamyflower",
+  "random_sequence": "dstest:blocks/dreamyflowerr",
   "pools": [
     {
       "rolls": 1.0,
@@ -12,7 +12,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "dstest:dreamyflower"
+          "name": "dstest:dreamyflowerr"
         }
       ]
     }

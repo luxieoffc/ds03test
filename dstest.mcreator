@@ -61,18 +61,31 @@
       }
     },
     {
-      "name": "Dreamyflower",
-      "type": "block",
+      "name": "Drfr",
+      "type": "particle",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "dreamyflower",
+      "registry_name": "drfr",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dstest/models/block/dreamyflower.json",
-          "src/main/resources/assets/dstest/models/item/dreamyflower.json",
-          "src/main/resources/assets/dstest/blockstates/dreamyflower.json",
-          "src/main/resources/data/dstest/loot_table/blocks/dreamyflower.json",
-          "src/main/java/net/mcreator/dstest/block/DreamyflowerBlock.java"
+          "src/main/java/net/mcreator/dstest/client/particle/DrfrParticle.java",
+          "src/main/resources/assets/dstest/particles/drfr.json"
+        ]
+      }
+    },
+    {
+      "name": "Dreamyflowerr",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dreamyflowerr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/loot_table/blocks/dreamyflowerr.json",
+          "src/main/resources/assets/dstest/models/item/dreamyflowerr.json",
+          "src/main/resources/assets/dstest/blockstates/dreamyflowerr.json",
+          "src/main/java/net/mcreator/dstest/block/DreamyflowerrBlock.java",
+          "src/main/resources/assets/dstest/models/block/dreamyflowerr.json"
         ]
       }
     }
@@ -88,29 +101,25 @@
       "subtitle": ""
     }
   ],
-  "tag_elements": {
-    "BLOCKS:minecraft:overworld_carver_replaceables": [
-      "~CUSTOM:Dreamygrass",
-      "~Blocks.DIRT#0",
-      "~Blocks.GRASS"
-    ]
-  },
+  "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "block.dstest.dreamygrass": "Dreamygrass",
+      "block.dstest.dreamygrass": "Dreamy grass",
       "subtitles.dreamylandamb": "",
       "item_group.dstest.ds": "Ds",
       "biome.dstest.what": "Wh AT",
       "biome.dstest.wht": "Wht",
       "item.dstest.dream_1": "Dream 1 Portal Igniter",
-      "block.dstest.dreamyflower": "Dreamy flower"
+      "block.dstest.dreamyflowerr": "Dreamyflowerr"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/dstest/mixin/NoiseGeneratorSettingsMixin.java",
       "src/main/java/net/mcreator/dstest/init/DstestModBiomes.java",
+      "src/main/java/net/mcreator/dstest/init/DstestModParticles.java",
+      "src/main/java/net/mcreator/dstest/init/DstestModParticleTypes.java",
       "src/main/java/net/mcreator/dstest/init/DstestModBlocks.java",
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
       "src/main/java/net/mcreator/dstest/DstestMod.java",
