@@ -122,13 +122,13 @@
       "src/main/java/net/mcreator/dstest/init/DstestModParticleTypes.java",
       "src/main/java/net/mcreator/dstest/init/DstestModBlocks.java",
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
-      "src/main/java/net/mcreator/dstest/DstestMod.java",
-      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/resources/assets/dstest/sounds.json",
       "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/resources/dstest.mixins.json",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/dstest/DstestMod.java",
       "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
-      "src/main/resources/assets/dstest/sounds.json",
+      "src/main/resources/dstest.mixins.json",
       "src/main/resources/pack.mcmeta"
     ]
   },
