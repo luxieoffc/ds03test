@@ -59,6 +59,22 @@
           "src/main/resources/data/dstest/worldgen/biome/wht.json"
         ]
       }
+    },
+    {
+      "name": "Dreamyflower",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dreamyflower",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dstest/models/block/dreamyflower.json",
+          "src/main/resources/assets/dstest/models/item/dreamyflower.json",
+          "src/main/resources/assets/dstest/blockstates/dreamyflower.json",
+          "src/main/resources/data/dstest/loot_table/blocks/dreamyflower.json",
+          "src/main/java/net/mcreator/dstest/block/DreamyflowerBlock.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -87,7 +103,8 @@
       "item_group.dstest.ds": "Ds",
       "biome.dstest.what": "Wh AT",
       "biome.dstest.wht": "Wht",
-      "item.dstest.dream_1": "Dream 1 Portal Igniter"
+      "item.dstest.dream_1": "Dream 1 Portal Igniter",
+      "block.dstest.dreamyflower": "Dreamy flower"
     }
   },
   "metadata": {

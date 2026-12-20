@@ -18,6 +18,10 @@
         {
           "block": "dstest:dreamygrass",
           "height": 40
+        },
+        {
+          "block": "dstest:dreamyflower",
+          "height": 1
         }
       ],
       "structure_overrides": []
