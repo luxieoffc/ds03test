@@ -4,5 +4,5 @@
     "cross": "dstest:block/dreamyflower",
     "particle": "dstest:block/dreamyflower"
   },
-  "render_type": "solid"
+  "render_type": "cutout_mipped"
 }
