@@ -20,5 +20,5 @@ public class DstestModTabs {
 				tabData.accept(DstestModBlocks.DREAMYGRASS.get().asItem());
 				tabData.accept(DstestModItems.DREAM_1.get());
 				tabData.accept(DstestModBlocks.DREAMYFLOWERR.get().asItem());
-			}).build());
+			}).withSearchBar().build());
 }

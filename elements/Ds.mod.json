@@ -2,10 +2,10 @@
   "_fv": 85,
   "_type": "tab",
   "definition": {
-    "name": "Ds",
+    "name": "Devoid Sonder Season 3",
     "icon": {
       "value": "CUSTOM:Dreamyflowerr"
     },
-    "showSearch": false
+    "showSearch": true
   }
 }

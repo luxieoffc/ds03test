@@ -8,10 +8,10 @@
       "registry_name": "dreamygrass",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dstest/models/item/dreamygrass.json",
           "src/main/resources/assets/dstest/blockstates/dreamygrass.json",
-          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
           "src/main/resources/assets/dstest/models/block/dreamygrass.json",
+          "src/main/resources/assets/dstest/models/item/dreamygrass.json",
+          "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
           "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json"
         ]
       }
@@ -68,8 +68,8 @@
       "registry_name": "drfr",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/dstest/client/particle/DrfrParticle.java",
-          "src/main/resources/assets/dstest/particles/drfr.json"
+          "src/main/resources/assets/dstest/particles/drfr.json",
+          "src/main/java/net/mcreator/dstest/client/particle/DrfrParticle.java"
         ]
       }
     },
@@ -82,10 +82,40 @@
       "metadata": {
         "files": [
           "src/main/resources/data/dstest/loot_table/blocks/dreamyflowerr.json",
-          "src/main/resources/assets/dstest/models/item/dreamyflowerr.json",
-          "src/main/resources/assets/dstest/blockstates/dreamyflowerr.json",
+          "src/main/resources/assets/dstest/models/block/dreamyflowerr.json",
           "src/main/java/net/mcreator/dstest/block/DreamyflowerrBlock.java",
-          "src/main/resources/assets/dstest/models/block/dreamyflowerr.json"
+          "src/main/resources/assets/dstest/blockstates/dreamyflowerr.json",
+          "src/main/resources/assets/dstest/models/item/dreamyflowerr.json"
+        ]
+      }
+    },
+    {
+      "name": "Dreams",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dreams",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/DreamsProcedure.java"
         ]
       }
     }
@@ -107,7 +137,7 @@
     "en_us": {
       "block.dstest.dreamygrass": "Dreamy grass",
       "subtitles.dreamylandamb": "",
-      "item_group.dstest.ds": "Ds",
+      "item_group.dstest.ds": "Devoid Sonder Season 3",
       "biome.dstest.what": "Wh AT",
       "biome.dstest.wht": "Wht",
       "item.dstest.dream_1": "Dream 1 Portal Igniter",
