@@ -93,7 +93,7 @@
       "name": "Dreams",
       "type": "procedure",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "dreams",
       "metadata": {
         "dependencies": [
@@ -136,6 +136,19 @@
       "metadata": {
         "files": [
           "src/main/resources/data/dstest/advancement/firstdreamever.json"
+        ]
+      }
+    },
+    {
+      "name": "Dreamsecondscript",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "dreamsecondscript",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/DreamsecondscriptProcedure.java"
         ]
       }
     }
