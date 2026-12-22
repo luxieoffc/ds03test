@@ -90,10 +90,22 @@
       }
     },
     {
+      "name": "Firstdreamever",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "firstdreamever",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/advancement/firstdreamever.json"
+        ]
+      }
+    },
+    {
       "name": "Dreams",
       "type": "procedure",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "dreams",
       "metadata": {
         "dependencies": [
@@ -128,32 +140,69 @@
       }
     },
     {
-      "name": "Firstdreamever",
+      "name": "Weldome",
       "type": "achievement",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "firstdreamever",
+      "registry_name": "weldome",
       "metadata": {
         "files": [
-          "src/main/resources/data/dstest/advancement/firstdreamever.json"
+          "src/main/resources/data/dstest/advancement/weldome.json"
         ]
       }
     },
     {
-      "name": "Dreamsecondscript",
+      "name": "DreamsEffectDisplayOverlayIngame",
       "type": "procedure",
       "compiles": true,
-      "locked_code": true,
-      "registry_name": "dreamsecondscript",
+      "locked_code": false,
+      "registry_name": "dreams_effect_display_overlay_ingame",
       "metadata": {
-        "dependencies": [],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
         "files": [
-          "src/main/java/net/mcreator/dstest/procedures/DreamsecondscriptProcedure.java"
+          "src/main/java/net/mcreator/dstest/procedures/DreamsEffectDisplayOverlayIngameProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "DreamsEffect",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dreams_effect",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/dstest/client/screens/DreamsEffectOverlay.java"
+        ]
+      }
+    },
+    {
+      "name": "Vhs",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vhs",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/dstest/client/screens/VhsOverlay.java"
         ]
       }
     }
   ],
-  "variable_elements": [],
+  "variable_elements": [
+    {
+      "name": "dreameffect",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
+    }
+  ],
   "sound_elements": [
     {
       "name": "dreamylandamb",
@@ -176,7 +225,22 @@
       "item.dstest.dream_1": "Dream 1 Portal Igniter",
       "block.dstest.dreamyflowerr": "Dreamyflowerr",
       "advancements.firstdreamever.descr": "your first dream ever",
-      "advancements.firstdreamever.title": "am i dreaming?"
+      "advancements.firstdreamever.title": "am i dreaming?",
+      "advancements.weldome.title": "Welcome to the hell",
+      "advancements.weldome.descr": "join Devoid Sonder for the first time"
+    },
+    "ru_ru": {
+      "block.dstest.dreamygrass": "Dreamy grass",
+      "subtitles.dreamylandamb": "",
+      "item_group.dstest.ds": "Devoid Sonder Season 3",
+      "biome.dstest.what": "Wh AT",
+      "biome.dstest.wht": "Wht",
+      "item.dstest.dream_1": "Dream 1 Portal Igniter",
+      "block.dstest.dreamyflowerr": "Dreamyflowerr",
+      "advancements.firstdreamever.descr": "твой первый сон",
+      "advancements.firstdreamever.title": "я сплю?",
+      "advancements.weldome.title": "Добро пожаловать в Ад",
+      "advancements.weldome.descr": "зайди на Девойд Сандер впервые"
     }
   },
   "metadata": {
@@ -194,7 +258,8 @@
       "src/main/java/net/mcreator/dstest/DstestMod.java",
       "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
       "src/main/resources/dstest.mixins.json",
-      "src/main/resources/pack.mcmeta"
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java"
     ]
   },
   "foldersRoot": {

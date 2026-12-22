@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "dstest:dreamyflowerr"
+    },
+    "title": {
+      "translate": "advancements.weldome.title"
+    },
+    "description": {
+      "translate": "advancements.weldome.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "weldome_0": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "parent": "minecraft:adventure/adventuring_time"
+}

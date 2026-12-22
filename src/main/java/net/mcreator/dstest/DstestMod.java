@@ -18,6 +18,7 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
+import net.mcreator.dstest.network.DstestModVariables;
 import net.mcreator.dstest.init.DstestModTabs;
 import net.mcreator.dstest.init.DstestModSounds;
 import net.mcreator.dstest.init.DstestModParticleTypes;
@@ -48,6 +49,7 @@ public class DstestMod {
 		DstestModBlocks.REGISTRY.register(modEventBus);
 		DstestModItems.REGISTRY.register(modEventBus);
 		DstestModTabs.REGISTRY.register(modEventBus);
+		DstestModVariables.ATTACHMENT_TYPES.register(modEventBus);
 		DstestModParticleTypes.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
