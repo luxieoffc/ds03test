@@ -8,10 +8,10 @@
       "registry_name": "dreamygrass",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dstest/blockstates/dreamygrass.json",
-          "src/main/resources/assets/dstest/models/block/dreamygrass.json",
           "src/main/resources/assets/dstest/models/item/dreamygrass.json",
+          "src/main/resources/assets/dstest/blockstates/dreamygrass.json",
           "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
+          "src/main/resources/assets/dstest/models/block/dreamygrass.json",
           "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json"
         ]
       },
@@ -69,8 +69,8 @@
       "registry_name": "drfr",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dstest/particles/drfr.json",
-          "src/main/java/net/mcreator/dstest/client/particle/DrfrParticle.java"
+          "src/main/java/net/mcreator/dstest/client/particle/DrfrParticle.java",
+          "src/main/resources/assets/dstest/particles/drfr.json"
         ]
       }
     },
@@ -83,10 +83,10 @@
       "metadata": {
         "files": [
           "src/main/resources/data/dstest/loot_table/blocks/dreamyflowerr.json",
-          "src/main/resources/assets/dstest/models/block/dreamyflowerr.json",
-          "src/main/java/net/mcreator/dstest/block/DreamyflowerrBlock.java",
+          "src/main/resources/assets/dstest/models/item/dreamyflowerr.json",
           "src/main/resources/assets/dstest/blockstates/dreamyflowerr.json",
-          "src/main/resources/assets/dstest/models/item/dreamyflowerr.json"
+          "src/main/java/net/mcreator/dstest/block/DreamyflowerrBlock.java",
+          "src/main/resources/assets/dstest/models/block/dreamyflowerr.json"
         ]
       }
     },
@@ -262,15 +262,15 @@
       "src/main/java/net/mcreator/dstest/init/DstestModParticleTypes.java",
       "src/main/java/net/mcreator/dstest/init/DstestModBlocks.java",
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
-      "src/main/resources/assets/dstest/sounds.json",
+      "src/main/java/net/mcreator/dstest/DstestMod.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
       "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/resources/META-INF/accesstransformer.cfg",
-      "src/main/java/net/mcreator/dstest/DstestMod.java",
-      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
       "src/main/resources/dstest.mixins.json",
-      "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java"
+      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
+      "src/main/resources/assets/dstest/sounds.json",
+      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java",
+      "src/main/resources/pack.mcmeta"
     ]
   },
   "foldersRoot": {
