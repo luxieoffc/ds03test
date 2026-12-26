@@ -64,6 +64,10 @@ public class DreamsProcedure {
 					_vars.dreameffect = true;
 					_vars.markSyncDirty();
 				}
+				DstestModVariables.MapVariables.get(world).IsAnyBodyInDream1 = true;
+				DstestModVariables.MapVariables.get(world).markSyncDirty();
+				if (entity instanceof Player _player)
+					_player.closeContainer();
 				if (entity instanceof ServerPlayer _player) {
 					AdvancementHolder _adv = _player.server.getAdvancements().get(ResourceLocation.parse("dstest:firstdreamever"));
 					if (_adv != null) {
@@ -75,7 +79,7 @@ public class DreamsProcedure {
 					}
 				}
 				if (entity instanceof Player _player && !_player.level().isClientSide())
-					_player.displayClientMessage(Component.literal("\"\u044F \u0441\u043F\u043B\u044E?\""), true);
+					_player.displayClientMessage(Component.literal("\"am i dreaming?\""), true);
 				if (entity instanceof ServerPlayer _player && !_player.level().isClientSide()) {
 					ResourceKey<Level> destinationType = ResourceKey.create(Registries.DIMENSION, ResourceLocation.parse("dstest:dream_1"));
 					if (_player.level().dimension() == destinationType)
@@ -90,8 +94,6 @@ public class DreamsProcedure {
 						_player.connection.send(new ClientboundLevelEventPacket(1032, BlockPos.ZERO, 0, false));
 					}
 				}
-				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-					_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 800, 1));
 				if (entity instanceof ServerPlayer _player)
 					_player.setGameMode(GameType.ADVENTURE);
 				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
@@ -103,6 +105,8 @@ public class DreamsProcedure {
 						_serverPlayer.connection.teleport(x, (y + 50), z, _ent.getYRot(), _ent.getXRot());
 				}
 				DstestMod.queueServerWork(800, () -> {
+					DstestModVariables.MapVariables.get(world).IsAnyBodyInDream1 = false;
+					DstestModVariables.MapVariables.get(world).markSyncDirty();
 					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
 						_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 60, 4));
 					DstestMod.queueServerWork(40, () -> {

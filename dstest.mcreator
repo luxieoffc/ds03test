@@ -14,7 +14,8 @@
           "src/main/java/net/mcreator/dstest/block/DreamygrassBlock.java",
           "src/main/resources/data/dstest/loot_table/blocks/dreamygrass.json"
         ]
-      }
+      },
+      "path": "~/Blocks"
     },
     {
       "name": "Ds",
@@ -99,7 +100,8 @@
         "files": [
           "src/main/resources/data/dstest/advancement/firstdreamever.json"
         ]
-      }
+      },
+      "path": "~/achivki_ebat"
     },
     {
       "name": "Dreams",
@@ -149,7 +151,8 @@
         "files": [
           "src/main/resources/data/dstest/advancement/weldome.json"
         ]
-      }
+      },
+      "path": "~/achivki_ebat"
     },
     {
       "name": "DreamsEffectDisplayOverlayIngame",
@@ -180,7 +183,8 @@
         "files": [
           "src/main/java/net/mcreator/dstest/client/screens/DreamsEffectOverlay.java"
         ]
-      }
+      },
+      "path": "~/Overlays"
     },
     {
       "name": "Vhs",
@@ -192,19 +196,8 @@
         "files": [
           "src/main/java/net/mcreator/dstest/client/screens/VhsOverlay.java"
         ]
-      }
-    },
-    {
-      "name": "Privetdummy",
-      "type": "achievement",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "privetdummy",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/dstest/advancement/privetdummy.json"
-        ]
-      }
+      },
+      "path": "~/Overlays"
     }
   ],
   "variable_elements": [
@@ -212,6 +205,12 @@
       "name": "dreameffect",
       "type": "logic",
       "scope": "player_lifetime",
+      "value": "false"
+    },
+    {
+      "name": "IsAnyBodyInDream1",
+      "type": "logic",
+      "scope": "map",
       "value": "false"
     }
   ],
@@ -239,9 +238,7 @@
       "advancements.firstdreamever.descr": "your first dream ever",
       "advancements.firstdreamever.title": "am i dreaming?",
       "advancements.weldome.title": "Welcome to the hell",
-      "advancements.weldome.descr": "join Devoid Sonder for the first time",
-      "advancements.privetdummy.title": "посхалко, новый способ общения",
-      "advancements.privetdummy.descr": "я смогу в дс только где-то в 13 часов"
+      "advancements.weldome.descr": "join Devoid Sonder for the first time"
     },
     "ru_ru": {
       "block.dstest.dreamygrass": "Dreamy grass",
@@ -254,9 +251,7 @@
       "advancements.firstdreamever.descr": "твой первый сон",
       "advancements.firstdreamever.title": "я сплю?",
       "advancements.weldome.title": "Добро пожаловать в Ад",
-      "advancements.weldome.descr": "зайди на Девойд Сандер впервые",
-      "advancements.privetdummy.title": "посхалко, новый способ общения",
-      "advancements.privetdummy.descr": "я смогу в дс только где-то в 13 часов"
+      "advancements.weldome.descr": "зайди на Девойд Сандер впервые"
     }
   },
   "metadata": {
@@ -267,20 +262,33 @@
       "src/main/java/net/mcreator/dstest/init/DstestModParticleTypes.java",
       "src/main/java/net/mcreator/dstest/init/DstestModBlocks.java",
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
-      "src/main/java/net/mcreator/dstest/DstestMod.java",
-      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/resources/assets/dstest/sounds.json",
       "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/resources/dstest.mixins.json",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/dstest/DstestMod.java",
       "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
-      "src/main/resources/assets/dstest/sounds.json",
-      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java",
-      "src/main/resources/pack.mcmeta"
+      "src/main/resources/dstest.mixins.json",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java"
     ]
   },
   "foldersRoot": {
     "name": "~",
-    "children": []
+    "children": [
+      {
+        "name": "achivki_ebat",
+        "children": []
+      },
+      {
+        "name": "Blocks",
+        "children": []
+      },
+      {
+        "name": "Overlays",
+        "children": []
+      }
+    ]
   },
   "workspaceSettings": {
     "modid": "dstest",
