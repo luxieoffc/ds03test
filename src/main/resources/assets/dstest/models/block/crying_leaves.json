@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "dstest:block/cryingleaves",
+    "up": "dstest:block/cryingleaves",
+    "north": "dstest:block/cryingleaves",
+    "east": "dstest:block/cryingleaves",
+    "south": "dstest:block/cryingleaves",
+    "west": "dstest:block/cryingleaves",
+    "particle": "dstest:block/cryingleaves"
+  },
+  "render_type": "solid"
+}

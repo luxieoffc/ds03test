@@ -75,6 +75,7 @@ public class DstestModVariables {
 		PlayerVariables clone = new PlayerVariables();
 		if (!event.isWasDeath()) {
 			clone.dreameffect = original.dreameffect;
+			clone.RandomDream = original.RandomDream;
 		}
 		event.getEntity().setData(PLAYER_VARIABLES, clone);
 	}
@@ -154,6 +155,8 @@ public class DstestModVariables {
 		public static final String DATA_NAME = "dstest_mapvars";
 		boolean _syncDirty = false;
 		public boolean IsAnyBodyInDream1 = false;
+		public boolean IsAnyBodyInDream2 = false;
+		public boolean IsAnyBodyInDream3 = false;
 
 		public static MapVariables load(CompoundTag tag, HolderLookup.Provider lookupProvider) {
 			MapVariables data = new MapVariables();
@@ -163,11 +166,15 @@ public class DstestModVariables {
 
 		public void read(CompoundTag nbt, HolderLookup.Provider lookupProvider) {
 			IsAnyBodyInDream1 = nbt.getBoolean("IsAnyBodyInDream1");
+			IsAnyBodyInDream2 = nbt.getBoolean("IsAnyBodyInDream2");
+			IsAnyBodyInDream3 = nbt.getBoolean("IsAnyBodyInDream3");
 		}
 
 		@Override
 		public CompoundTag save(CompoundTag nbt, HolderLookup.Provider lookupProvider) {
 			nbt.putBoolean("IsAnyBodyInDream1", IsAnyBodyInDream1);
+			nbt.putBoolean("IsAnyBodyInDream2", IsAnyBodyInDream2);
+			nbt.putBoolean("IsAnyBodyInDream3", IsAnyBodyInDream3);
 			return nbt;
 		}
 
@@ -230,17 +237,20 @@ public class DstestModVariables {
 	public static class PlayerVariables implements INBTSerializable<CompoundTag> {
 		boolean _syncDirty = false;
 		public boolean dreameffect = false;
+		public double RandomDream = 1.0;
 
 		@Override
 		public CompoundTag serializeNBT(HolderLookup.Provider lookupProvider) {
 			CompoundTag nbt = new CompoundTag();
 			nbt.putBoolean("dreameffect", dreameffect);
+			nbt.putDouble("RandomDream", RandomDream);
 			return nbt;
 		}
 
 		@Override
 		public void deserializeNBT(HolderLookup.Provider lookupProvider, CompoundTag nbt) {
 			dreameffect = nbt.getBoolean("dreameffect");
+			RandomDream = nbt.getDouble("RandomDream");
 		}
 
 		public void markSyncDirty() {

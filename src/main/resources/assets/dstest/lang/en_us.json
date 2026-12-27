@@ -9,5 +9,9 @@
   "advancements.firstdreamever.descr": "your first dream ever",
   "advancements.firstdreamever.title": "am i dreaming?",
   "advancements.weldome.title": "Welcome to the hell",
-  "advancements.weldome.descr": "join Devoid Sonder for the first time"
+  "advancements.weldome.descr": "join Devoid Sonder for the first time",
+  "block.dstest.trees_with_eyes": "Crying Tree",
+  "biome.dstest.tree_and_night": "Tree And Night",
+  "item.dstest.dream_2": "Dream 2 Portal Igniter",
+  "block.dstest.crying_leaves": "Crying Leaves"
 }

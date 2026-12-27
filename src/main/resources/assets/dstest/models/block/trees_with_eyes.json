@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minecraft:block/black_concrete_powder",
+    "up": "minecraft:block/black_concrete_powder",
+    "north": "dstest:block/cryinglog",
+    "east": "dstest:block/cryinglog",
+    "south": "dstest:block/cryinglog",
+    "west": "dstest:block/cryinglog",
+    "particle": "minecraft:block/black_concrete_powder"
+  },
+  "render_type": "solid"
+}

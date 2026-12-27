@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "dstest:block/dream_2_portal_ew"
+    },
+    "axis=x": {
+      "model": "dstest:block/dream_2_portal_ns"
+    }
+  }
+}

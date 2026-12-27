@@ -34,7 +34,7 @@
     "fixedTimeValue": 0,
     "coordinateScale": 1.0,
     "infiniburnTag": "minecraft:infiniburn_overworld",
-    "bedWorks": true,
+    "bedWorks": false,
     "hasSkyLight": true,
     "imitateOverworldBehaviour": true,
     "piglinSafe": false,
