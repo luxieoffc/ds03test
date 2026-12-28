@@ -8,20 +8,22 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 
 import net.minecraft.world.level.block.Block;
 
-import net.mcreator.dstest.block.*;
+import net.mcreator.dstest.block.TreesWithEyesBlock;
+import net.mcreator.dstest.block.DreamygrassBlock;
+import net.mcreator.dstest.block.DreamyflowerrBlock;
+import net.mcreator.dstest.block.Dream2PortalBlock;
+import net.mcreator.dstest.block.CryingLeavesBlock;
 import net.mcreator.dstest.DstestMod;
 
 public class DstestModBlocks {
 	public static final DeferredRegister.Blocks REGISTRY = DeferredRegister.createBlocks(DstestMod.MODID);
 	public static final DeferredBlock<Block> DREAMYGRASS;
-	public static final DeferredBlock<Block> DREAM_1_PORTAL;
 	public static final DeferredBlock<Block> DREAMYFLOWERR;
 	public static final DeferredBlock<Block> TREES_WITH_EYES;
 	public static final DeferredBlock<Block> DREAM_2_PORTAL;
 	public static final DeferredBlock<Block> CRYING_LEAVES;
 	static {
 		DREAMYGRASS = REGISTRY.register("dreamygrass", DreamygrassBlock::new);
-		DREAM_1_PORTAL = REGISTRY.register("dream_1_portal", Dream1PortalBlock::new);
 		DREAMYFLOWERR = REGISTRY.register("dreamyflowerr", DreamyflowerrBlock::new);
 		TREES_WITH_EYES = REGISTRY.register("trees_with_eyes", TreesWithEyesBlock::new);
 		DREAM_2_PORTAL = REGISTRY.register("dream_2_portal", Dream2PortalBlock::new);

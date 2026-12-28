@@ -245,7 +245,7 @@ public class DreamsProcedure {
 				} else if (entity.getData(DstestModVariables.PLAYER_VARIABLES).RandomDream == 3) {
 					if (DstestModVariables.MapVariables.get(world).IsAnyBodyInDream3 == false) {
 						if (entity instanceof Player _player && !_player.level().isClientSide())
-							_player.displayClientMessage(Component.literal("\"..am i... dreaming.. or.. ugh.. not??\""), true);
+							_player.displayClientMessage(Component.literal("\"goodnight... me?... or us\""), true);
 						if (entity instanceof ServerPlayer _player && !_player.level().isClientSide()) {
 							ResourceKey<Level> destinationType = ResourceKey.create(Registries.DIMENSION, ResourceLocation.parse("dstest:dream_3"));
 							if (_player.level().dimension() == destinationType)
@@ -280,7 +280,7 @@ public class DreamsProcedure {
 							}
 						}
 						if (entity instanceof Player _player && !_player.level().isClientSide())
-							_player.displayClientMessage(Component.literal("\"nightmare...\""), true);
+							_player.displayClientMessage(Component.literal("\"..am i... dreaming.. or.. ugh.. not??\""), true);
 						if (entity instanceof ServerPlayer _player)
 							_player.setGameMode(GameType.ADVENTURE);
 						if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())

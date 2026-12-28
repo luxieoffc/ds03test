@@ -13,7 +13,7 @@
       "value": "CUSTOM:Dreamygrass"
     },
     "fluidBlock": {
-      "value": "Blocks.AIR"
+      "value": "Blocks.POLISHED_ANDESITE_STAIRS"
     },
     "seaLevel": 63,
     "generateOreVeins": true,
@@ -34,7 +34,7 @@
     "fixedTimeValue": 0,
     "coordinateScale": 1.0,
     "infiniburnTag": "minecraft:infiniburn_overworld",
-    "bedWorks": false,
+    "bedWorks": true,
     "hasSkyLight": true,
     "imitateOverworldBehaviour": true,
     "piglinSafe": false,
@@ -43,12 +43,12 @@
     "maxMonsterSpawnLightLimit": 7,
     "monsterSpawnBlockLightLimit": 0,
     "portalFrame": {
-      "value": "Blocks.RAW_GOLD_BLOCK"
+      "value": ""
     },
     "portalParticles": {
       "value": "PORTAL"
     },
-    "portalLuminance": 2,
+    "portalLuminance": 0,
     "portalSound": {
       "value": "block.portal.ambient"
     },
@@ -60,11 +60,11 @@
     },
     "creativeTabs": [
       {
-        "value": "CUSTOM:Ds"
+        "value": "TOOLS"
       }
     ],
-    "texture": "minecraft:amethyst_shard",
-    "portalTexture": "minecraft:campfire_fire",
-    "enablePortal": true
+    "texture": "",
+    "portalTexture": "",
+    "enablePortal": false
   }
 }

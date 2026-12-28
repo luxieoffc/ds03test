@@ -18,7 +18,6 @@ public class DstestModTabs {
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> DS = REGISTRY.register("ds",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.dstest.ds")).icon(() -> new ItemStack(DstestModBlocks.DREAMYFLOWERR.get())).displayItems((parameters, tabData) -> {
 				tabData.accept(DstestModBlocks.DREAMYGRASS.get().asItem());
-				tabData.accept(DstestModItems.DREAM_1.get());
 				tabData.accept(DstestModBlocks.DREAMYFLOWERR.get().asItem());
 				tabData.accept(DstestModBlocks.TREES_WITH_EYES.get().asItem());
 				tabData.accept(DstestModItems.DREAM_2.get());
