@@ -5,14 +5,19 @@ package net.mcreator.dstest.init;
 
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
 
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.network.chat.Component;
 import net.minecraft.core.registries.Registries;
 
 import net.mcreator.dstest.DstestMod;
 
+@EventBusSubscriber
 public class DstestModTabs {
 	public static final DeferredRegister<CreativeModeTab> REGISTRY = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, DstestMod.MODID);
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> DS = REGISTRY.register("ds",
@@ -22,4 +27,11 @@ public class DstestModTabs {
 				tabData.accept(DstestModBlocks.TREES_WITH_EYES.get().asItem());
 				tabData.accept(DstestModItems.DREAM_2.get());
 			}).withSearchBar().build());
+
+	@SubscribeEvent
+	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
+		if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+			tabData.accept(DstestModItems.SEASON_1.get());
+		}
+	}
 }

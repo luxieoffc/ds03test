@@ -275,6 +275,53 @@
           "src/main/resources/data/dstest/dimension/dream_1.json"
         ]
       }
+    },
+    {
+      "name": "Season1",
+      "type": "dimension",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "season_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/dstest/item/Season1Item.java",
+          "src/main/resources/data/dstest/dimension/season_1.json",
+          "src/main/java/net/mcreator/dstest/world/dimension/Season1Dimension.java",
+          "src/main/java/net/mcreator/dstest/world/teleporter/Season1PortalShape.java",
+          "src/main/java/net/mcreator/dstest/block/Season1PortalBlock.java",
+          "src/main/resources/assets/dstest/models/item/season_1.json",
+          "src/main/resources/data/dstest/dimension_type/season_1.json",
+          "src/main/resources/assets/dstest/blockstates/season_1_portal.json",
+          "src/main/java/net/mcreator/dstest/world/teleporter/Season1Teleporter.java",
+          "src/main/resources/assets/dstest/models/block/season_1_portal_ew.json",
+          "src/main/resources/assets/dstest/models/block/season_1_portal_ns.json"
+        ]
+      }
+    },
+    {
+      "name": "Spizdili",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spizdili",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/worldgen/biome/spizdili.json"
+        ]
+      }
+    },
+    {
+      "name": "Season2spizdili",
+      "type": "procedure",
+      "compiles": false,
+      "locked_code": true,
+      "registry_name": "season_2spizdili",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/Season2spizdiliProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -321,6 +368,7 @@
   ],
   "tag_elements": {
     "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~Blocks.DIRT#0",
       "~CUSTOM:Dreamygrass",
       "~Blocks.BEDROCK",
       "~Blocks.GRASS"
@@ -342,7 +390,9 @@
       "block.dstest.trees_with_eyes": "Crying Tree",
       "biome.dstest.tree_and_night": "Tree And Night",
       "item.dstest.dream_2": "Dream 2 Portal Igniter",
-      "block.dstest.crying_leaves": "Crying Leaves"
+      "block.dstest.crying_leaves": "Crying Leaves",
+      "item.dstest.season_1": "Season 1 Portal Igniter",
+      "biome.dstest.spizdili": "Spizdili"
     },
     "ru_ru": {
       "block.dstest.dreamygrass": "Dreamy grass",
@@ -358,7 +408,9 @@
       "block.dstest.trees_with_eyes": "Crying Tree",
       "biome.dstest.tree_and_night": "Tree And Night",
       "item.dstest.dream_2": "Dream 2 Portal Igniter",
-      "block.dstest.crying_leaves": "Crying Leaves"
+      "block.dstest.crying_leaves": "Crying Leaves",
+      "item.dstest.season_1": "Season 1 Portal Igniter",
+      "biome.dstest.spizdili": "Spizdili"
     }
   },
   "metadata": {
@@ -369,15 +421,15 @@
       "src/main/java/net/mcreator/dstest/init/DstestModParticleTypes.java",
       "src/main/java/net/mcreator/dstest/init/DstestModBlocks.java",
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
-      "src/main/resources/assets/dstest/sounds.json",
+      "src/main/java/net/mcreator/dstest/DstestMod.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
       "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/resources/META-INF/accesstransformer.cfg",
-      "src/main/java/net/mcreator/dstest/DstestMod.java",
-      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
       "src/main/resources/dstest.mixins.json",
-      "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java"
+      "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
+      "src/main/resources/assets/dstest/sounds.json",
+      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java",
+      "src/main/resources/pack.mcmeta"
     ]
   },
   "foldersRoot": {

@@ -1,0 +1,22 @@
+{
+  "type": "dstest:season_1",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "dstest:spizdili",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "height": 1,
+          "block": "minecraft:bedrock"
+        },
+        {
+          "height": 3,
+          "block": "dstest:dreamygrass"
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}
