@@ -214,7 +214,8 @@
           "src/main/resources/data/dstest/loot_table/blocks/trees_with_eyes.json",
           "src/main/resources/assets/dstest/models/item/trees_with_eyes.json"
         ]
-      }
+      },
+      "path": "~/Blocks"
     },
     {
       "name": "TreeAndNight",
@@ -266,6 +267,21 @@
           "src/main/resources/assets/dstest/models/item/crying_leaves.json",
           "src/main/resources/assets/dstest/blockstates/crying_leaves.json"
         ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "Dream3",
+      "type": "dimension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dream_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/dimension/dream_3.json",
+          "src/main/resources/data/dstest/dimension_type/dream_3.json",
+          "src/main/java/net/mcreator/dstest/world/dimension/Dream3Dimension.java"
+        ]
       }
     }
   ],
@@ -313,6 +329,7 @@
   ],
   "tag_elements": {
     "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~CUSTOM:Dreamygrass",
       "~Blocks.BEDROCK",
       "~Blocks.GRASS"
     ]

@@ -55,9 +55,11 @@ public class DreamsProcedure {
 		if (entity == null)
 			return;
 		if (blockstate.is(BlockTags.create(ResourceLocation.parse("minecraft:beds")))) {
-			if (event instanceof ICancellableEvent _cancellable) {
-				_cancellable.setCanceled(true);
-			}
+			DstestMod.queueServerWork(40, () -> {
+				if (event instanceof ICancellableEvent _cancellable) {
+					_cancellable.setCanceled(true);
+				}
+			});
 			DstestMod.queueServerWork(60, () -> {
 				{
 					DstestModVariables.PlayerVariables _vars = entity.getData(DstestModVariables.PLAYER_VARIABLES);
@@ -146,13 +148,15 @@ public class DreamsProcedure {
 								}
 								if (entity instanceof ServerPlayer _player)
 									_player.setGameMode(GameType.SURVIVAL);
+								if (world instanceof ServerLevel _level)
+									_level.setDayTime(0);
 							});
 						});
 					}
 				} else if (entity.getData(DstestModVariables.PLAYER_VARIABLES).RandomDream == 2) {
 					if (DstestModVariables.MapVariables.get(world).IsAnyBodyInDream2 == false) {
 						if (entity instanceof Player _player && !_player.level().isClientSide())
-							_player.displayClientMessage(Component.literal("\"i can not sleep... something is wathing.\""), true);
+							_player.displayClientMessage(Component.literal("\"i can not sleep... something is watching.\""), true);
 						if (entity instanceof ServerPlayer _player && !_player.level().isClientSide()) {
 							ResourceKey<Level> destinationType = ResourceKey.create(Registries.DIMENSION, ResourceLocation.parse("dstest:dream_2"));
 							if (_player.level().dimension() == destinationType)
@@ -192,6 +196,8 @@ public class DreamsProcedure {
 							_player.setGameMode(GameType.ADVENTURE);
 						if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
 							_entity.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 800, 1));
+						if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 800, 1));
 						{
 							Entity _ent = entity;
 							_ent.teleportTo(x, (y + 150), z);
@@ -231,15 +237,17 @@ public class DreamsProcedure {
 								}
 								if (entity instanceof ServerPlayer _player)
 									_player.setGameMode(GameType.SURVIVAL);
+								if (world instanceof ServerLevel _level)
+									_level.setDayTime(0);
 							});
 						});
 					}
 				} else if (entity.getData(DstestModVariables.PLAYER_VARIABLES).RandomDream == 3) {
 					if (DstestModVariables.MapVariables.get(world).IsAnyBodyInDream3 == false) {
 						if (entity instanceof Player _player && !_player.level().isClientSide())
-							_player.displayClientMessage(Component.literal("\"i can not sleep... something is wathing.\""), true);
+							_player.displayClientMessage(Component.literal("\"..am i... dreaming.. or.. ugh.. not??\""), true);
 						if (entity instanceof ServerPlayer _player && !_player.level().isClientSide()) {
-							ResourceKey<Level> destinationType = Level.END;
+							ResourceKey<Level> destinationType = ResourceKey.create(Registries.DIMENSION, ResourceLocation.parse("dstest:dream_3"));
 							if (_player.level().dimension() == destinationType)
 								return;
 							ServerLevel nextLevel = _player.server.getLevel(destinationType);
@@ -257,7 +265,7 @@ public class DreamsProcedure {
 							_vars.dreameffect = true;
 							_vars.markSyncDirty();
 						}
-						DstestModVariables.MapVariables.get(world).IsAnyBodyInDream2 = true;
+						DstestModVariables.MapVariables.get(world).IsAnyBodyInDream3 = true;
 						DstestModVariables.MapVariables.get(world).markSyncDirty();
 						if (entity instanceof Player _player)
 							_player.closeContainer();
@@ -316,6 +324,8 @@ public class DreamsProcedure {
 								}
 								if (entity instanceof ServerPlayer _player)
 									_player.setGameMode(GameType.SURVIVAL);
+								if (world instanceof ServerLevel _level)
+									_level.setDayTime(0);
 							});
 						});
 					}
