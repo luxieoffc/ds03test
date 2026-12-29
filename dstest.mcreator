@@ -229,7 +229,8 @@
           "src/main/resources/assets/dstest/models/item/dream_2.json",
           "src/main/resources/data/dstest/dimension/dream_2.json"
         ]
-      }
+      },
+      "path": "~/Dreams"
     },
     {
       "name": "CryingLeaves",
@@ -260,7 +261,8 @@
           "src/main/resources/data/dstest/dimension_type/dream_3.json",
           "src/main/java/net/mcreator/dstest/world/dimension/Dream3Dimension.java"
         ]
-      }
+      },
+      "path": "~/Dreams"
     },
     {
       "name": "Dream1",
@@ -274,7 +276,8 @@
           "src/main/java/net/mcreator/dstest/world/dimension/Dream1Dimension.java",
           "src/main/resources/data/dstest/dimension/dream_1.json"
         ]
-      }
+      },
+      "path": "~/Dreams"
     },
     {
       "name": "Season1",
@@ -313,13 +316,25 @@
     {
       "name": "Season2spizdili",
       "type": "procedure",
-      "compiles": false,
+      "compiles": true,
       "locked_code": true,
       "registry_name": "season_2spizdili",
       "metadata": {
         "dependencies": [],
         "files": [
           "src/main/java/net/mcreator/dstest/procedures/Season2spizdiliProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "LuxTobiPizda",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lux_tobi_pizda",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dstest/advancement/lux_tobi_pizda.json"
         ]
       }
     }
@@ -392,7 +407,9 @@
       "item.dstest.dream_2": "Dream 2 Portal Igniter",
       "block.dstest.crying_leaves": "Crying Leaves",
       "item.dstest.season_1": "Season 1 Portal Igniter",
-      "biome.dstest.spizdili": "Spizdili"
+      "biome.dstest.spizdili": "Spizdili",
+      "advancements.lux_tobi_pizda.descr": "Lux Tobi Pizda",
+      "advancements.lux_tobi_pizda.title": "Lux Tobi Pizda"
     },
     "ru_ru": {
       "block.dstest.dreamygrass": "Dreamy grass",
@@ -410,7 +427,9 @@
       "item.dstest.dream_2": "Dream 2 Portal Igniter",
       "block.dstest.crying_leaves": "Crying Leaves",
       "item.dstest.season_1": "Season 1 Portal Igniter",
-      "biome.dstest.spizdili": "Spizdili"
+      "biome.dstest.spizdili": "Spizdili",
+      "advancements.lux_tobi_pizda.descr": "Lux Tobi Pizda",
+      "advancements.lux_tobi_pizda.title": "Lux Tobi Pizda"
     }
   },
   "metadata": {
@@ -421,15 +440,15 @@
       "src/main/java/net/mcreator/dstest/init/DstestModParticleTypes.java",
       "src/main/java/net/mcreator/dstest/init/DstestModBlocks.java",
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
-      "src/main/java/net/mcreator/dstest/DstestMod.java",
-      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/resources/assets/dstest/sounds.json",
       "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/resources/dstest.mixins.json",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/dstest/DstestMod.java",
       "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
-      "src/main/resources/assets/dstest/sounds.json",
-      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java",
-      "src/main/resources/pack.mcmeta"
+      "src/main/resources/dstest.mixins.json",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java"
     ]
   },
   "foldersRoot": {
@@ -445,6 +464,10 @@
       },
       {
         "name": "Overlays",
+        "children": []
+      },
+      {
+        "name": "Dreams",
         "children": []
       }
     ]
