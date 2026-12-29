@@ -5,7 +5,7 @@
     "settings": {
       "biome": "dstest:wht",
       "lakes": false,
-      "features": false,
+      "features": true,
       "layers": [
         {
           "height": 1,
