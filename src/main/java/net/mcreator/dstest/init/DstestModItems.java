@@ -14,6 +14,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.BlockItem;
 
 import net.mcreator.dstest.item.Season1Item;
+import net.mcreator.dstest.item.EriksPickAxeItem;
 import net.mcreator.dstest.item.Dream2Item;
 import net.mcreator.dstest.DstestMod;
 
@@ -27,6 +28,7 @@ public class DstestModItems {
 	public static final DeferredItem<Item> SEASON_1;
 	public static final DeferredItem<Item> VOIDER_SPAWN_EGG;
 	public static final DeferredItem<Item> ERIK_LOVER_MINING_7008_SPAWN_EGG;
+	public static final DeferredItem<Item> ERIKS_PICK_AXE;
 	static {
 		DREAMYGRASS = block(DstestModBlocks.DREAMYGRASS);
 		DREAMYFLOWERR = block(DstestModBlocks.DREAMYFLOWERR, new Item.Properties().rarity(Rarity.RARE));
@@ -36,6 +38,7 @@ public class DstestModItems {
 		SEASON_1 = REGISTRY.register("season_1", Season1Item::new);
 		VOIDER_SPAWN_EGG = REGISTRY.register("voider_spawn_egg", () -> new DeferredSpawnEggItem(DstestModEntities.VOIDER, -1, -1, new Item.Properties()));
 		ERIK_LOVER_MINING_7008_SPAWN_EGG = REGISTRY.register("erik_lover_mining_7008_spawn_egg", () -> new DeferredSpawnEggItem(DstestModEntities.ERIK_LOVER_MINING_7008, -1, -1, new Item.Properties()));
+		ERIKS_PICK_AXE = REGISTRY.register("eriks_pick_axe", EriksPickAxeItem::new);
 	}
 
 	// Start of user code block custom items

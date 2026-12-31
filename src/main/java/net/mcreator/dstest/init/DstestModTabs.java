@@ -27,6 +27,7 @@ public class DstestModTabs {
 				tabData.accept(DstestModBlocks.TREES_WITH_EYES.get().asItem());
 				tabData.accept(DstestModItems.DREAM_2.get());
 				tabData.accept(DstestModItems.ERIK_LOVER_MINING_7008_SPAWN_EGG.get());
+				tabData.accept(DstestModItems.ERIKS_PICK_AXE.get());
 			}).withSearchBar().build());
 
 	@SubscribeEvent

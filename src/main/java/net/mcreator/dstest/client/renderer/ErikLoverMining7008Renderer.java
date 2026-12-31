@@ -10,7 +10,7 @@ import net.minecraft.client.model.HumanoidModel;
 import net.mcreator.dstest.entity.ErikLoverMining7008Entity;
 
 public class ErikLoverMining7008Renderer extends HumanoidMobRenderer<ErikLoverMining7008Entity, HumanoidModel<ErikLoverMining7008Entity>> {
-	private final ResourceLocation entityTexture = ResourceLocation.parse("dstest:textures/entities/steve.png");
+	private final ResourceLocation entityTexture = ResourceLocation.parse("dstest:textures/entities/stevev2.png");
 
 	public ErikLoverMining7008Renderer(EntityRendererProvider.Context context) {
 		super(context, new HumanoidModel<ErikLoverMining7008Entity>(context.bakeLayer(ModelLayers.PLAYER)), 0.5f);

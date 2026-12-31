@@ -17,4 +17,5 @@ public class DstestModSounds {
 	public static final DeferredHolder<SoundEvent, SoundEvent> DREAMYLANDAMB = REGISTRY.register("dreamylandamb", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("dstest", "dreamylandamb")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> VOIDERWALKING = REGISTRY.register("voiderwalking", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("dstest", "voiderwalking")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> VOIDERBREATHING = REGISTRY.register("voiderbreathing", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("dstest", "voiderbreathing")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> ERIKBOSSFIGHT = REGISTRY.register("erikbossfight", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("dstest", "erikbossfight")));
 }

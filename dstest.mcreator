@@ -445,6 +445,32 @@
           "src/main/java/net/mcreator/dstest/client/renderer/ErikLoverMining7008Renderer.java"
         ]
       }
+    },
+    {
+      "name": "EriksPickAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eriks_pick_axe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/dstest/item/EriksPickAxeItem.java",
+          "src/main/resources/assets/dstest/models/item/eriks_pick_axe.json"
+        ]
+      }
+    },
+    {
+      "name": "ErikLoverMining7008EntityDies",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "erik_lover_mining_7008_entity_dies",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/ErikLoverMining7008EntityDiesProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -509,14 +535,24 @@
       ],
       "category": "neutral",
       "subtitle": "Voider is breathing"
+    },
+    {
+      "name": "erikbossfight",
+      "files": [
+        "erikbossfight"
+      ],
+      "category": "master",
+      "subtitle": ""
     }
   ],
   "tag_elements": {
     "BLOCKS:minecraft:overworld_carver_replaceables": [
-      "~Blocks.DIRT#0",
       "~CUSTOM:Dreamygrass",
       "~Blocks.BEDROCK",
       "~Blocks.GRASS"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:EriksPickAxe"
     ]
   },
   "tab_element_order": {},
@@ -547,7 +583,10 @@
       "subtitles.voiderwalking": "Something is coming",
       "subtitles.voiderbreathing": "Voider is breathing",
       "item.dstest.erik_lover_mining_7008_spawn_egg": "_ErikLoveMining7008_ Spawn Egg",
-      "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_"
+      "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_",
+      "item.dstest.eriks_pick_axe.description_0": "Эта кирка пренадлежала \"ему\"",
+      "item.dstest.eriks_pick_axe": "Eriks PickAxe",
+      "subtitles.erikbossfight": ""
     },
     "ru_ru": {
       "block.dstest.dreamygrass": "Dreamy grass",
@@ -575,7 +614,10 @@
       "subtitles.voiderwalking": "Something is coming",
       "subtitles.voiderbreathing": "Voider is breathing",
       "item.dstest.erik_lover_mining_7008_spawn_egg": "_ErikLoveMining7008_ Spawn Egg",
-      "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_"
+      "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_",
+      "item.dstest.eriks_pick_axe.description_0": "Эта кирка пренадлежала \"ему\"",
+      "item.dstest.eriks_pick_axe": "Eriks PickAxe",
+      "subtitles.erikbossfight": ""
     }
   },
   "metadata": {

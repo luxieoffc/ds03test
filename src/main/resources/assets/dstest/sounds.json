@@ -24,5 +24,13 @@
         "stream": false
       }
     ]
+  },
+  "erikbossfight": {
+    "sounds": [
+      {
+        "name": "dstest:erikbossfight",
+        "stream": false
+      }
+    ]
   }
 }
