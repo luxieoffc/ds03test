@@ -26,12 +26,15 @@ public class DstestModTabs {
 				tabData.accept(DstestModBlocks.DREAMYFLOWERR.get().asItem());
 				tabData.accept(DstestModBlocks.TREES_WITH_EYES.get().asItem());
 				tabData.accept(DstestModItems.DREAM_2.get());
+				tabData.accept(DstestModItems.ERIK_LOVER_MINING_7008_SPAWN_EGG.get());
 			}).withSearchBar().build());
 
 	@SubscribeEvent
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
 		if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
 			tabData.accept(DstestModItems.SEASON_1.get());
+		} else if (tabData.getTabKey() == CreativeModeTabs.SPAWN_EGGS) {
+			tabData.accept(DstestModItems.VOIDER_SPAWN_EGG.get());
 		}
 	}
 }

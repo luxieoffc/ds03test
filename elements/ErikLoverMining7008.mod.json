@@ -1,0 +1,160 @@
+{
+  "_fv": 85,
+  "_type": "livingentity",
+  "definition": {
+    "mobName": "_ErikLoveMining7008_",
+    "mobLabel": "",
+    "mobModelName": "Biped",
+    "mobModelTexture": "steve.png",
+    "transparentModelCondition": {
+      "fixedValue": false
+    },
+    "isShakingCondition": {
+      "fixedValue": false
+    },
+    "solidBoundingBox": {
+      "fixedValue": false
+    },
+    "visualScale": {
+      "fixedValue": 1.0
+    },
+    "boundingBoxScale": {
+      "fixedValue": 1.0
+    },
+    "modelLayers": [],
+    "animations": [],
+    "modelWidth": 0.6,
+    "modelHeight": 1.8,
+    "modelShadowSize": 0.5,
+    "mountedYOffset": 0.0,
+    "hasSpawnEgg": true,
+    "spawnEggBaseColor": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "spawnEggDotColor": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "spawnEggTexture": "minecraft:iron_pickaxe",
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:Ds"
+      }
+    ],
+    "isBoss": false,
+    "bossBarColor": "PINK",
+    "bossBarType": "PROGRESS",
+    "equipmentMainHand": {
+      "value": ""
+    },
+    "equipmentOffHand": {
+      "value": ""
+    },
+    "equipmentHelmet": {
+      "value": ""
+    },
+    "equipmentBody": {
+      "value": ""
+    },
+    "equipmentLeggings": {
+      "value": ""
+    },
+    "equipmentBoots": {
+      "value": ""
+    },
+    "mobBehaviourType": "Mob",
+    "mobCreatureType": "UNDEFINED",
+    "attackStrength": 3,
+    "attackKnockback": 0.0,
+    "knockbackResistance": 0.0,
+    "movementSpeed": 0.3,
+    "stepHeight": 0.6,
+    "armorBaseValue": 0.0,
+    "trackingRange": 64,
+    "followRange": 16,
+    "health": 10,
+    "xpAmount": 0,
+    "waterMob": false,
+    "breatheUnderwater": {
+      "fixedValue": false
+    },
+    "pushedByFluids": {
+      "fixedValue": true
+    },
+    "flyingMob": false,
+    "inventorySize": 9,
+    "inventoryStackSize": 99,
+    "disableCollisions": false,
+    "ridable": false,
+    "canControlForward": false,
+    "canControlStrafe": false,
+    "immuneToFire": false,
+    "immuneToArrows": false,
+    "immuneToFallDamage": false,
+    "immuneToCactus": false,
+    "immuneToDrowning": false,
+    "immuneToLightning": false,
+    "immuneToPotions": false,
+    "immuneToPlayer": false,
+    "immuneToExplosion": false,
+    "immuneToTrident": false,
+    "immuneToAnvil": false,
+    "immuneToWither": false,
+    "immuneToDragonBreath": false,
+    "mobDrop": {
+      "value": ""
+    },
+    "livingSound": {
+      "value": ""
+    },
+    "hurtSound": {
+      "value": "entity.generic.hurt"
+    },
+    "deathSound": {
+      "value": "entity.generic.death"
+    },
+    "stepSound": {
+      "value": ""
+    },
+    "raidCelebrationSound": {
+      "value": ""
+    },
+    "entityDataEntries": [],
+    "hasAI": true,
+    "aiBase": "(none)",
+    "aixml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"aitasks_container\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"java_code\"><field name=\"CODE\">this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.MAINHAND, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_PICKAXE));&amp;#10;this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.HEAD, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_HELMET));&amp;#10;this.setDropChance(net.minecraft.world.entity.EquipmentSlot.MAINHAND, 0.0F);&amp;#10;this.setDropChance(net.minecraft.world.entity.EquipmentSlot.HEAD, 0.0F);&amp;#10;&amp;#10;this.goalSelector.addGoal(0, new net.minecraft.world.entity.ai.goal.FloatGoal(this));&amp;#10;&amp;#10;this.goalSelector.addGoal(1, new net.minecraft.world.entity.ai.goal.Goal() {&amp;#10;    private boolean joined = false;&amp;#10;    private boolean deathHandled = false;&amp;#10;    private int advTimer = 600;&amp;#10;    private int hitCount = 0;&amp;#10;    private int lastHurtTime = 0;&amp;#10;    private boolean enraged = false;&amp;#10;    private int gearTick = 0;&amp;#10;    private int attackCooldown = 0;&amp;#10;    private net.minecraft.world.entity.LivingEntity rageTarget;&amp;#10;    private final com.mojang.authlib.GameProfile fakeProfile = new com.mojang.authlib.GameProfile(java.util.UUID.nameUUIDFromBytes(\"OfflinePlayer:_ErikLoveMining7008_\".getBytes()), \"_ErikLoveMining7008_\");&amp;#10;&amp;#10;    private final String[] advKeys = {&amp;#10;        \"advancements.story.mine_stone.title\",&amp;#10;        \"advancements.story.upgrade_tools.title\",&amp;#10;        \"advancements.story.smelt_iron.title\",&amp;#10;        \"advancements.story.iron_tools.title\",&amp;#10;        \"advancements.story.mine_diamond.title\",&amp;#10;        \"advancements.story.lava_bucket.title\",&amp;#10;        \"advancements.adventure.sleep_in_bed.title\"&amp;#10;    };&amp;#10;&amp;#10;    {&amp;#10;        this.setFlags(java.util.EnumSet.of(&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.MOVE,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.LOOK,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.JUMP&amp;#10;        ));&amp;#10;    }&amp;#10;&amp;#10;    private void broadcast(net.minecraft.network.chat.Component msg) {&amp;#10;        if (ErikLoverMining7008Entity.this.level().getServer() != null) {&amp;#10;            ErikLoverMining7008Entity.this.level().getServer().getPlayerList().broadcastSystemMessage(msg, false);&amp;#10;        }&amp;#10;    }&amp;#10;&amp;#10;    private void addToTab() {&amp;#10;        try {&amp;#10;            net.minecraft.server.MinecraftServer srv = ErikLoverMining7008Entity.this.level().getServer();&amp;#10;            if (srv != null) {&amp;#10;                net.minecraft.network.RegistryFriendlyByteBuf buf = new net.minecraft.network.RegistryFriendlyByteBuf(&amp;#10;                    io.netty.buffer.Unpooled.buffer(), srv.registryAccess(), net.neoforged.neoforge.network.connection.ConnectionType.NEOFORGE&amp;#10;                );&amp;#10;                java.util.EnumSet&lt;net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action&gt; actions =&amp;#10;                    java.util.EnumSet.of(&amp;#10;                        net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.ADD_PLAYER,&amp;#10;                        net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.UPDATE_LISTED,&amp;#10;                        net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.UPDATE_LATENCY,&amp;#10;                        net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.UPDATE_GAME_MODE&amp;#10;                    );&amp;#10;                buf.writeEnumSet(actions, net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.class);&amp;#10;                buf.writeVarInt(1);&amp;#10;                buf.writeUUID(this.fakeProfile.getId());&amp;#10;                buf.writeUtf(this.fakeProfile.getName());&amp;#10;                buf.writeVarInt(0);&amp;#10;                buf.writeBoolean(true);&amp;#10;                buf.writeVarInt(15);&amp;#10;                buf.writeVarInt(0);&amp;#10;                buf.writeBoolean(false);&amp;#10;                net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket pkt =&amp;#10;                    net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.STREAM_CODEC.decode(buf);&amp;#10;                buf.release();&amp;#10;                for (net.minecraft.server.level.ServerPlayer sp : srv.getPlayerList().getPlayers()) {&amp;#10;                    sp.connection.send(pkt);&amp;#10;                }&amp;#10;            }&amp;#10;        } catch (Exception ignored) {}&amp;#10;    }&amp;#10;&amp;#10;    private void removeFromTab() {&amp;#10;        try {&amp;#10;            net.minecraft.server.MinecraftServer srv = ErikLoverMining7008Entity.this.level().getServer();&amp;#10;            if (srv != null) {&amp;#10;                for (net.minecraft.server.level.ServerPlayer sp : srv.getPlayerList().getPlayers()) {&amp;#10;                    sp.connection.send(new net.minecraft.network.protocol.game.ClientboundPlayerInfoRemovePacket(java.util.List.of(this.fakeProfile.getId())));&amp;#10;                }&amp;#10;            }&amp;#10;        } catch (Exception ignored) {}&amp;#10;    }&amp;#10;    @Override&amp;#10;    public boolean canUse() {&amp;#10;        if (!ErikLoverMining7008Entity.this.level().isClientSide()) {&amp;#10;            if (ErikLoverMining7008Entity.this.isDeadOrDying() &amp;&amp; !this.deathHandled) {&amp;#10;                this.deathHandled = true;&amp;#10;                broadcast(net.minecraft.network.chat.Component.translatable(\"chat.erik.death\"));&amp;#10;                removeFromTab();&amp;#10;                broadcast(net.minecraft.network.chat.Component.translatable(\"multiplayer.player.left\", \"_ErikLoveMining7008_\").withStyle(net.minecraft.ChatFormatting.YELLOW));&amp;#10;                return false;&amp;#10;            }&amp;#10;            if (!this.joined) {&amp;#10;                this.joined = true;&amp;#10;                addToTab();&amp;#10;                broadcast(net.minecraft.network.chat.Component.translatable(\"multiplayer.player.joined\", \"_ErikLoveMining7008_\").withStyle(net.minecraft.ChatFormatting.YELLOW));&amp;#10;            }&amp;#10;            if (!this.enraged &amp;&amp; --this.advTimer == 0) {&amp;#10;                this.advTimer = 900 + ErikLoverMining7008Entity.this.getRandom().nextInt(900);&amp;#10;                String key = this.advKeys[ErikLoverMining7008Entity.this.getRandom().nextInt(this.advKeys.length)];&amp;#10;                net.minecraft.network.chat.Component advTitle = net.minecraft.network.chat.Component.literal(\"[\").append(net.minecraft.network.chat.Component.translatable(key)).append(\"]\").withStyle(net.minecraft.ChatFormatting.GREEN);&amp;#10;                broadcast(net.minecraft.network.chat.Component.translatable(\"chat.type.advancement.task\", \"_ErikLoveMining7008_\", advTitle));&amp;#10;            }&amp;#10;            int hurtTime = ErikLoverMining7008Entity.this.getLastHurtByMobTimestamp();&amp;#10;            if (hurtTime != this.lastHurtTime &amp;&amp; ErikLoverMining7008Entity.this.getLastHurtByMob() != null) {&amp;#10;                this.lastHurtTime = hurtTime;&amp;#10;                this.hitCount++;&amp;#10;                if (this.hitCount &gt;= 4 &amp;&amp; !this.enraged) {&amp;#10;                    this.enraged = true;&amp;#10;                    this.rageTarget = ErikLoverMining7008Entity.this.getLastHurtByMob();&amp;#10;                    this.gearTick = 0;&amp;#10;                    return true;&amp;#10;                }&amp;#10;            }&amp;#10;        }&amp;#10;        return this.enraged;&amp;#10;    }&amp;#10;&amp;#10;    @Override&amp;#10;    public boolean canContinueToUse() {&amp;#10;        return this.enraged &amp;&amp; !ErikLoverMining7008Entity.this.isDeadOrDying();&amp;#10;    }&amp;#10;&amp;#10;    @Override&amp;#10;    public void tick() {&amp;#10;        net.minecraft.world.level.Level level = ErikLoverMining7008Entity.this.level();&amp;#10;        if (level.isClientSide()) return;&amp;#10;&amp;#10;        if (this.rageTarget == null || !this.rageTarget.isAlive()) {&amp;#10;            removeFromTab();&amp;#10;            broadcast(net.minecraft.network.chat.Component.translatable(\"multiplayer.player.left\", \"_ErikLoveMining7008_\").withStyle(net.minecraft.ChatFormatting.YELLOW));&amp;#10;            broadcast(net.minecraft.network.chat.Component.translatable(\"chat.erik.ragequit\"));&amp;#10;            ErikLoverMining7008Entity.this.discard();&amp;#10;            return;&amp;#10;        }&amp;#10;&amp;#10;        ErikLoverMining7008Entity.this.setSprinting(true);&amp;#10;        ErikLoverMining7008Entity.this.getLookControl().setLookAt(this.rageTarget, 45.0F, 45.0F);&amp;#10;&amp;#10;        this.gearTick++;&amp;#10;        if (this.gearTick == 1) {&amp;#10;            equip(net.minecraft.world.entity.EquipmentSlot.FEET, net.minecraft.world.item.Items.IRON_BOOTS);&amp;#10;        } else if (this.gearTick == 7) {&amp;#10;            equip(net.minecraft.world.entity.EquipmentSlot.LEGS, net.minecraft.world.item.Items.IRON_LEGGINGS);&amp;#10;        } else if (this.gearTick == 14) {&amp;#10;            equip(net.minecraft.world.entity.EquipmentSlot.CHEST, net.minecraft.world.item.Items.IRON_CHESTPLATE);&amp;#10;        } else if (this.gearTick == 20) {&amp;#10;            ErikLoverMining7008Entity.this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.MAINHAND, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.GOLDEN_APPLE));&amp;#10;            ErikLoverMining7008Entity.this.startUsingItem(net.minecraft.world.InteractionHand.MAIN_HAND);&amp;#10;        } else if (this.gearTick &gt;= 21 &amp;&amp; !(this.gearTick &gt;= 48)) {&amp;#10;            if (this.gearTick % 4 == 0) {&amp;#10;                level.playSound(null, ErikLoverMining7008Entity.this.blockPosition(), net.minecraft.sounds.SoundEvents.GENERIC_EAT, net.minecraft.sounds.SoundSource.PLAYERS, 0.9F, 1.0F);&amp;#10;            }&amp;#10;        } else if (this.gearTick == 48) {&amp;#10;            ErikLoverMining7008Entity.this.stopUsingItem();&amp;#10;            level.playSound(null, ErikLoverMining7008Entity.this.blockPosition(), net.minecraft.sounds.SoundEvents.PLAYER_BURP, net.minecraft.sounds.SoundSource.PLAYERS, 0.9F, 1.0F);&amp;#10;            ErikLoverMining7008Entity.this.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.REGENERATION, 100, 1));&amp;#10;            ErikLoverMining7008Entity.this.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.ABSORPTION, 2400, 0));&amp;#10;            ErikLoverMining7008Entity.this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.MAINHAND, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_AXE));&amp;#10;            ErikLoverMining7008Entity.this.setDropChance(net.minecraft.world.entity.EquipmentSlot.MAINHAND, 0.0F);&amp;#10;        }&amp;#10;&amp;#10;        double moveSpeed = !(this.gearTick &gt;= 48) ? 0.65D : 1.15D;&amp;#10;        ErikLoverMining7008Entity.this.getNavigation().moveTo(this.rageTarget, moveSpeed);&amp;#10;&amp;#10;        if (this.gearTick &gt;= 48 &amp;&amp; ErikLoverMining7008Entity.this.onGround() &amp;&amp; ErikLoverMining7008Entity.this.getDeltaMovement().horizontalDistanceSqr() &gt;= 0.01D &amp;&amp; ErikLoverMining7008Entity.this.tickCount % 12 == 0) {&amp;#10;            ErikLoverMining7008Entity.this.jumpFromGround();&amp;#10;        }&amp;#10;&amp;#10;        if (this.attackCooldown != 0) this.attackCooldown--;&amp;#10;        if (!(ErikLoverMining7008Entity.this.distanceToSqr(this.rageTarget) &gt;= 5.0D) &amp;&amp; this.attackCooldown == 0 &amp;&amp; this.gearTick &gt;= 48) {&amp;#10;            this.attackCooldown = 14;&amp;#10;            ErikLoverMining7008Entity.this.swing(net.minecraft.world.InteractionHand.MAIN_HAND);&amp;#10;            this.rageTarget.hurt(level.damageSources().mobAttack(ErikLoverMining7008Entity.this), 7.0F);&amp;#10;        }&amp;#10;    }&amp;#10;&amp;#10;    private void equip(net.minecraft.world.entity.EquipmentSlot slot, net.minecraft.world.item.Item item) {&amp;#10;        ErikLoverMining7008Entity.this.setItemSlot(slot, new net.minecraft.world.item.ItemStack(item));&amp;#10;        ErikLoverMining7008Entity.this.setDropChance(slot, 0.0F);&amp;#10;        ErikLoverMining7008Entity.this.level().playSound(null, ErikLoverMining7008Entity.this.blockPosition(), net.minecraft.sounds.SoundEvents.ARMOR_EQUIP_IRON.value(), net.minecraft.sounds.SoundSource.PLAYERS, 1.0F, 1.0F);&amp;#10;    }&amp;#10;});&amp;#10;this.goalSelector.addGoal(2, new net.minecraft.world.entity.ai.goal.Goal() {&amp;#10;    private net.minecraft.world.entity.LivingEntity attacker;&amp;#10;    private int fleeTicks = 0;&amp;#10;    private int lookBackTicks = 0;&amp;#10;    {&amp;#10;        this.setFlags(java.util.EnumSet.of(&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.MOVE,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.LOOK,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.JUMP&amp;#10;        ));&amp;#10;    }&amp;#10;    @Override&amp;#10;    public boolean canUse() {&amp;#10;        if (ErikLoverMining7008Entity.this.isDeadOrDying()) return false;&amp;#10;        net.minecraft.world.entity.LivingEntity lastHurt = ErikLoverMining7008Entity.this.getLastHurtByMob();&amp;#10;        if (lastHurt != null &amp;&amp; lastHurt.isAlive()) {&amp;#10;            int diff = ErikLoverMining7008Entity.this.tickCount - ErikLoverMining7008Entity.this.getLastHurtByMobTimestamp();&amp;#10;            if (diff &gt;= 0 &amp;&amp; !(diff &gt;= 120)) {&amp;#10;                this.attacker = lastHurt;&amp;#10;                return true;&amp;#10;            }&amp;#10;        }&amp;#10;        return false;&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void start() {&amp;#10;        this.fleeTicks = 120;&amp;#10;        ErikLoverMining7008Entity.this.setSprinting(true);&amp;#10;    }&amp;#10;    @Override&amp;#10;    public boolean canContinueToUse() {&amp;#10;        return this.fleeTicks != 0 &amp;&amp; this.attacker != null &amp;&amp; this.attacker.isAlive() &amp;&amp; !ErikLoverMining7008Entity.this.isDeadOrDying();&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void tick() {&amp;#10;        this.fleeTicks--;&amp;#10;        net.minecraft.world.phys.Vec3 away = ErikLoverMining7008Entity.this.position().subtract(this.attacker.position()).normalize();&amp;#10;        double tx = ErikLoverMining7008Entity.this.getX() + away.x * 16.0D;&amp;#10;        double tz = ErikLoverMining7008Entity.this.getZ() + away.z * 16.0D;&amp;#10;        if (ErikLoverMining7008Entity.this.getNavigation().isDone() || this.fleeTicks % 15 == 0) {&amp;#10;            ErikLoverMining7008Entity.this.getNavigation().moveTo(tx, ErikLoverMining7008Entity.this.getY(), tz, 1.15D);&amp;#10;        }&amp;#10;        if (ErikLoverMining7008Entity.this.onGround() &amp;&amp; ErikLoverMining7008Entity.this.getDeltaMovement().horizontalDistanceSqr() &gt;= 0.01D &amp;&amp; this.fleeTicks % 12 == 0) {&amp;#10;            ErikLoverMining7008Entity.this.jumpFromGround();&amp;#10;        }&amp;#10;        if (this.fleeTicks % 40 == 0) this.lookBackTicks = 8;&amp;#10;        if (this.lookBackTicks != 0) {&amp;#10;            this.lookBackTicks--;&amp;#10;            ErikLoverMining7008Entity.this.getLookControl().setLookAt(this.attacker, 60.0F, 30.0F);&amp;#10;        } else {&amp;#10;            ErikLoverMining7008Entity.this.getLookControl().setLookAt(tx, ErikLoverMining7008Entity.this.getEyeY(), tz, 40.0F, 30.0F);&amp;#10;        }&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void stop() {&amp;#10;        ErikLoverMining7008Entity.this.setSprinting(false);&amp;#10;        this.attacker = null;&amp;#10;    }&amp;#10;});&amp;#10;&amp;#10;this.goalSelector.addGoal(3, new net.minecraft.world.entity.ai.goal.Goal() {&amp;#10;    private net.minecraft.world.entity.player.Player player;&amp;#10;    private int greetTicks = 0;&amp;#10;    private int cooldown = 0;&amp;#10;    {&amp;#10;        this.setFlags(java.util.EnumSet.of(&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.MOVE,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.LOOK,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.JUMP&amp;#10;        ));&amp;#10;    }&amp;#10;    @Override&amp;#10;    public boolean canUse() {&amp;#10;        if (ErikLoverMining7008Entity.this.isDeadOrDying()) return false;&amp;#10;        if (this.cooldown != 0) { this.cooldown--; return false; }&amp;#10;        this.player = ErikLoverMining7008Entity.this.level().getNearestPlayer(ErikLoverMining7008Entity.this, 7.0D);&amp;#10;        return this.player != null &amp;&amp; this.player.isAlive() &amp;&amp; !this.player.isSpectator();&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void start() {&amp;#10;        this.greetTicks = 36;&amp;#10;        ErikLoverMining7008Entity.this.getNavigation().stop();&amp;#10;    }&amp;#10;    @Override&amp;#10;    public boolean canContinueToUse() {&amp;#10;        return this.greetTicks != 0 &amp;&amp; this.player != null &amp;&amp; this.player.isAlive() &amp;&amp; !ErikLoverMining7008Entity.this.isDeadOrDying();&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void tick() {&amp;#10;        this.greetTicks--;&amp;#10;        ErikLoverMining7008Entity.this.getNavigation().stop();&amp;#10;        ErikLoverMining7008Entity.this.getLookControl().setLookAt(this.player, 35.0F, 35.0F);&amp;#10;        if (ErikLoverMining7008Entity.this.onGround() &amp;&amp; (this.greetTicks == 30 || this.greetTicks == 18 || this.greetTicks == 6)) {&amp;#10;            ErikLoverMining7008Entity.this.jumpFromGround();&amp;#10;        }&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void stop() {&amp;#10;        this.player = null;&amp;#10;        this.cooldown = 600;&amp;#10;    }&amp;#10;});&amp;#10;this.goalSelector.addGoal(4, new net.minecraft.world.entity.ai.goal.Goal() {&amp;#10;    private net.minecraft.core.BlockPos targetBlock = null;&amp;#10;    private int mineProgress = 0;&amp;#10;    private int searchCooldown = 0;&amp;#10;    {&amp;#10;        this.setFlags(java.util.EnumSet.of(&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.MOVE,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.LOOK&amp;#10;        ));&amp;#10;    }&amp;#10;    @Override&amp;#10;    public boolean canUse() {&amp;#10;        if (ErikLoverMining7008Entity.this.isDeadOrDying()) return false;&amp;#10;        if (this.searchCooldown != 0) { this.searchCooldown--; return false; }&amp;#10;        this.targetBlock = findVisibleOreOrStone();&amp;#10;        if (this.targetBlock == null) { this.searchCooldown = 15; return false; }&amp;#10;        return true;&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void start() {&amp;#10;        this.mineProgress = 0;&amp;#10;        ErikLoverMining7008Entity.this.getNavigation().moveTo(this.targetBlock.getX() + 0.5D, this.targetBlock.getY(), this.targetBlock.getZ() + 0.5D, 1.0D);&amp;#10;    }&amp;#10;    @Override&amp;#10;    public boolean canContinueToUse() {&amp;#10;        return this.targetBlock != null &amp;&amp; isMineable(this.targetBlock) &amp;&amp; !(this.mineProgress &gt;= 80) &amp;&amp; !ErikLoverMining7008Entity.this.isDeadOrDying();&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void tick() {&amp;#10;        net.minecraft.world.level.Level level = ErikLoverMining7008Entity.this.level();&amp;#10;        if (level.isClientSide()) return;&amp;#10;        double distSqr = ErikLoverMining7008Entity.this.distanceToSqr(this.targetBlock.getX() + 0.5D, this.targetBlock.getY() + 0.5D, this.targetBlock.getZ() + 0.5D);&amp;#10;        ErikLoverMining7008Entity.this.getLookControl().setLookAt(this.targetBlock.getX() + 0.5D, this.targetBlock.getY() + 0.5D, this.targetBlock.getZ() + 0.5D, 30.0F, 30.0F);&amp;#10;        if (distSqr &gt;= 12.0D || !hasDirectLineOfSight(level, this.targetBlock)) {&amp;#10;            if (ErikLoverMining7008Entity.this.getNavigation().isDone()) {&amp;#10;                ErikLoverMining7008Entity.this.getNavigation().moveTo(this.targetBlock.getX() + 0.5D, this.targetBlock.getY(), this.targetBlock.getZ() + 0.5D, 1.05D);&amp;#10;            }&amp;#10;            if (ErikLoverMining7008Entity.this.onGround() &amp;&amp; ErikLoverMining7008Entity.this.getDeltaMovement().horizontalDistanceSqr() &gt;= 0.01D &amp;&amp; ErikLoverMining7008Entity.this.tickCount % 14 == 0) {&amp;#10;                ErikLoverMining7008Entity.this.jumpFromGround();&amp;#10;            }&amp;#10;        } else {&amp;#10;            ErikLoverMining7008Entity.this.getNavigation().stop();&amp;#10;            this.mineProgress++;&amp;#10;            if (this.mineProgress % 6 == 0) {&amp;#10;                ErikLoverMining7008Entity.this.swing(net.minecraft.world.InteractionHand.MAIN_HAND);&amp;#10;                level.playSound(null, this.targetBlock, level.getBlockState(this.targetBlock).getSoundType().getHitSound(), net.minecraft.sounds.SoundSource.BLOCKS, 0.6F, 1.0F);&amp;#10;            }&amp;#10;            if (this.mineProgress &gt;= 24) {&amp;#10;                level.destroyBlock(this.targetBlock, true, ErikLoverMining7008Entity.this);&amp;#10;                this.targetBlock = null;&amp;#10;            }&amp;#10;        }&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void stop() {&amp;#10;        this.targetBlock = null;&amp;#10;        this.mineProgress = 0;&amp;#10;    }&amp;#10;    private boolean hasDirectLineOfSight(net.minecraft.world.level.Level level, net.minecraft.core.BlockPos pos) {&amp;#10;        net.minecraft.world.phys.Vec3 eye = ErikLoverMining7008Entity.this.getEyePosition();&amp;#10;        net.minecraft.world.phys.Vec3 center = net.minecraft.world.phys.Vec3.atCenterOf(pos);&amp;#10;        net.minecraft.world.phys.BlockHitResult hit = level.clip(new net.minecraft.world.level.ClipContext(&amp;#10;            eye, center, net.minecraft.world.level.ClipContext.Block.COLLIDER, net.minecraft.world.level.ClipContext.Fluid.NONE, ErikLoverMining7008Entity.this&amp;#10;        ));&amp;#10;        return hit.getType() == net.minecraft.world.phys.HitResult.Type.MISS || hit.getBlockPos().equals(pos);&amp;#10;    }&amp;#10;    private boolean isExposed(net.minecraft.world.level.Level level, net.minecraft.core.BlockPos pos) {&amp;#10;        for (net.minecraft.core.Direction dir : net.minecraft.core.Direction.values()) {&amp;#10;            if (!level.getBlockState(pos.relative(dir)).isSolidRender(level, pos.relative(dir))) return true;&amp;#10;        }&amp;#10;        return false;&amp;#10;    }&amp;#10;    private net.minecraft.core.BlockPos findVisibleOreOrStone() {&amp;#10;        net.minecraft.world.level.Level level = ErikLoverMining7008Entity.this.level();&amp;#10;        net.minecraft.core.BlockPos origin = ErikLoverMining7008Entity.this.blockPosition();&amp;#10;        net.minecraft.core.BlockPos bestStone = null;&amp;#10;        double bestDist = Double.MAX_VALUE;&amp;#10;        for (int dx = -8; dx != 9; dx++) {&amp;#10;            for (int dy = -3; dy != 5; dy++) {&amp;#10;                for (int dz = -8; dz != 9; dz++) {&amp;#10;                    net.minecraft.core.BlockPos pos = origin.offset(dx, dy, dz);&amp;#10;                    if (!isMineable(pos) || !isExposed(level, pos) || !hasDirectLineOfSight(level, pos)) continue;&amp;#10;                    if (level.getBlockState(pos).is(net.neoforged.neoforge.common.Tags.Blocks.ORES)) return pos;&amp;#10;                    double d = origin.distSqr(pos);&amp;#10;                    if (!(d &gt;= bestDist) &amp;&amp; d &gt;= 1.5D) { bestDist = d; bestStone = pos; }&amp;#10;                }&amp;#10;            }&amp;#10;        }&amp;#10;        return bestStone;&amp;#10;    }&amp;#10;    private boolean isMineable(net.minecraft.core.BlockPos pos) {&amp;#10;        net.minecraft.world.level.block.state.BlockState state = ErikLoverMining7008Entity.this.level().getBlockState(pos);&amp;#10;        return state.is(net.neoforged.neoforge.common.Tags.Blocks.ORES) || state.is(net.minecraft.tags.BlockTags.BASE_STONE_OVERWORLD) || state.is(net.minecraft.tags.BlockTags.BASE_STONE_NETHER);&amp;#10;    }&amp;#10;});&amp;#10;&amp;#10;this.goalSelector.addGoal(5, new net.minecraft.world.entity.ai.goal.Goal() {&amp;#10;    private net.minecraft.core.BlockPos exploreTarget = null;&amp;#10;    private int reselectTimer = 0;&amp;#10;    {&amp;#10;        this.setFlags(java.util.EnumSet.of(&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.MOVE,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.LOOK&amp;#10;        ));&amp;#10;    }&amp;#10;    @Override&amp;#10;    public boolean canUse() {&amp;#10;        return !ErikLoverMining7008Entity.this.isDeadOrDying();&amp;#10;    }&amp;#10;    @Override&amp;#10;    public void tick() {&amp;#10;        net.minecraft.world.level.Level level = ErikLoverMining7008Entity.this.level();&amp;#10;        if (level.isClientSide()) return;&amp;#10;        if (this.exploreTarget == null || ErikLoverMining7008Entity.this.getNavigation().isDone() || ++this.reselectTimer &gt;= 100) {&amp;#10;            this.reselectTimer = 0;&amp;#10;            this.exploreTarget = findCaveOrBuildingOrField();&amp;#10;            ErikLoverMining7008Entity.this.getNavigation().moveTo(this.exploreTarget.getX() + 0.5D, this.exploreTarget.getY(), this.exploreTarget.getZ() + 0.5D, 1.05D);&amp;#10;        }&amp;#10;        if (ErikLoverMining7008Entity.this.onGround() &amp;&amp; ErikLoverMining7008Entity.this.getDeltaMovement().horizontalDistanceSqr() &gt;= 0.01D &amp;&amp; ErikLoverMining7008Entity.this.tickCount % 13 == 0) {&amp;#10;            ErikLoverMining7008Entity.this.jumpFromGround();&amp;#10;        }&amp;#10;    }&amp;#10;    private net.minecraft.core.BlockPos findCaveOrBuildingOrField() {&amp;#10;        net.minecraft.world.level.Level level = ErikLoverMining7008Entity.this.level();&amp;#10;        net.minecraft.core.BlockPos origin = ErikLoverMining7008Entity.this.blockPosition();&amp;#10;        for (int i = 0; i != 24; i++) {&amp;#10;            int rx = ErikLoverMining7008Entity.this.getRandom().nextInt(33) - 16;&amp;#10;            int ry = ErikLoverMining7008Entity.this.getRandom().nextInt(13) - 6;&amp;#10;            int rz = ErikLoverMining7008Entity.this.getRandom().nextInt(33) - 16;&amp;#10;            net.minecraft.core.BlockPos p = origin.offset(rx, ry, rz);&amp;#10;            net.minecraft.world.level.block.state.BlockState st = level.getBlockState(p);&amp;#10;            if (st.is(net.minecraft.tags.BlockTags.PLANKS) || st.is(net.minecraft.tags.BlockTags.DOORS) || st.is(net.minecraft.world.level.block.Blocks.COBBLESTONE)) {&amp;#10;                return p;&amp;#10;            }&amp;#10;            if (level.isEmptyBlock(p) &amp;&amp; !(level.getBrightness(net.minecraft.world.level.LightLayer.SKY, p) &gt;= 4)) {&amp;#10;                return p;&amp;#10;            }&amp;#10;        }&amp;#10;        int wx = ErikLoverMining7008Entity.this.getRandom().nextInt(37) - 18;&amp;#10;        int wz = ErikLoverMining7008Entity.this.getRandom().nextInt(37) - 18;&amp;#10;        return level.getHeightmapPos(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, origin.offset(wx, 0, wz));&amp;#10;    }&amp;#10;});&amp;#10;</field></block></next></block></xml>",
+    "breedable": false,
+    "tameable": false,
+    "breedTriggerItems": [],
+    "ranged": false,
+    "rangedAttackItem": {
+      "value": ""
+    },
+    "rangedItemType": "Default item",
+    "rangedAttackInterval": 20,
+    "rangedAttackRadius": 10.0,
+    "spawnThisMob": false,
+    "doesDespawnWhenIdle": false,
+    "spawningProbability": 20,
+    "mobSpawningType": "monster",
+    "minNumberOfMobsPerGroup": 4,
+    "maxNumberOfMobsPerGroup": 4,
+    "restrictionBiomes": [],
+    "spawnInDungeons": false,
+    "raidSpawnsCount": [
+      4,
+      3,
+      3,
+      4,
+      4,
+      4,
+      2
+    ],
+    "sensitiveToVibration": false,
+    "vibrationalEvents": [],
+    "vibrationSensitivityRadius": {
+      "fixedValue": 7.0
+    }
+  }
+}

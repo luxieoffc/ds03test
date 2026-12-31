@@ -19,11 +19,7 @@ import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
 import net.mcreator.dstest.network.DstestModVariables;
-import net.mcreator.dstest.init.DstestModTabs;
-import net.mcreator.dstest.init.DstestModSounds;
-import net.mcreator.dstest.init.DstestModParticleTypes;
-import net.mcreator.dstest.init.DstestModItems;
-import net.mcreator.dstest.init.DstestModBlocks;
+import net.mcreator.dstest.init.*;
 
 import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.Queue;
@@ -48,6 +44,7 @@ public class DstestMod {
 		DstestModSounds.REGISTRY.register(modEventBus);
 		DstestModBlocks.REGISTRY.register(modEventBus);
 		DstestModItems.REGISTRY.register(modEventBus);
+		DstestModEntities.REGISTRY.register(modEventBus);
 		DstestModTabs.REGISTRY.register(modEventBus);
 		DstestModVariables.ATTACHMENT_TYPES.register(modEventBus);
 		DstestModParticleTypes.REGISTRY.register(modEventBus);

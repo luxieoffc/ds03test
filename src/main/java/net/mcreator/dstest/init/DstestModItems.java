@@ -6,6 +6,7 @@ package net.mcreator.dstest.init;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.common.DeferredSpawnEggItem;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.Rarity;
@@ -24,6 +25,8 @@ public class DstestModItems {
 	public static final DeferredItem<Item> DREAM_2;
 	public static final DeferredItem<Item> CRYING_LEAVES;
 	public static final DeferredItem<Item> SEASON_1;
+	public static final DeferredItem<Item> VOIDER_SPAWN_EGG;
+	public static final DeferredItem<Item> ERIK_LOVER_MINING_7008_SPAWN_EGG;
 	static {
 		DREAMYGRASS = block(DstestModBlocks.DREAMYGRASS);
 		DREAMYFLOWERR = block(DstestModBlocks.DREAMYFLOWERR, new Item.Properties().rarity(Rarity.RARE));
@@ -31,6 +34,8 @@ public class DstestModItems {
 		DREAM_2 = REGISTRY.register("dream_2", Dream2Item::new);
 		CRYING_LEAVES = block(DstestModBlocks.CRYING_LEAVES, new Item.Properties().rarity(Rarity.RARE));
 		SEASON_1 = REGISTRY.register("season_1", Season1Item::new);
+		VOIDER_SPAWN_EGG = REGISTRY.register("voider_spawn_egg", () -> new DeferredSpawnEggItem(DstestModEntities.VOIDER, -1, -1, new Item.Properties()));
+		ERIK_LOVER_MINING_7008_SPAWN_EGG = REGISTRY.register("erik_lover_mining_7008_spawn_egg", () -> new DeferredSpawnEggItem(DstestModEntities.ERIK_LOVER_MINING_7008, -1, -1, new Item.Properties()));
 	}
 
 	// Start of user code block custom items

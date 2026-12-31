@@ -299,7 +299,8 @@
           "src/main/resources/assets/dstest/models/block/season_1_portal_ew.json",
           "src/main/resources/assets/dstest/models/block/season_1_portal_ns.json"
         ]
-      }
+      },
+      "path": "~/Dreams"
     },
     {
       "name": "Spizdili",
@@ -337,6 +338,113 @@
           "src/main/resources/data/dstest/advancement/lux_tobi_pizda.json"
         ]
       }
+    },
+    {
+      "name": "Voider",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "voider",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/dstest/entity/VoiderEntity.java",
+          "src/main/resources/assets/dstest/models/item/voider_spawn_egg.json",
+          "src/main/java/net/mcreator/dstest/client/renderer/VoiderRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "VoiderPlaybackConditionAngry",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "voider_playback_condition_angry",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/VoiderPlaybackConditionAngryProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VoiderOnEntityTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "voider_on_entity_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/VoiderOnEntityTickUpdateProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VoiderPlaybackConditionSpots",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "voider_playback_condition_spots",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/VoiderPlaybackConditionSpotsProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VoiderPlaybackConditionIsRunning",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "voider_playback_condition_is_running",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/VoiderPlaybackConditionIsRunningProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ErikLoverMining7008",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "erik_lover_mining_7008",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dstest/models/item/erik_lover_mining_7008_spawn_egg.json",
+          "src/main/java/net/mcreator/dstest/entity/ErikLoverMining7008Entity.java",
+          "src/main/java/net/mcreator/dstest/client/renderer/ErikLoverMining7008Renderer.java"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -369,6 +477,12 @@
       "type": "number",
       "scope": "player_lifetime",
       "value": "1.0"
+    },
+    {
+      "name": "IsAnyBodyInServer1Dream",
+      "type": "logic",
+      "scope": "map",
+      "value": "false"
     }
   ],
   "sound_elements": [
@@ -379,6 +493,22 @@
       ],
       "category": "ambient",
       "subtitle": ""
+    },
+    {
+      "name": "voiderwalking",
+      "files": [
+        "skeleton-construction-steps"
+      ],
+      "category": "master",
+      "subtitle": "Something is coming"
+    },
+    {
+      "name": "voiderbreathing",
+      "files": [
+        "haunting-monster-breath-sound-8-vol-004-by-alesiadavina-royalty-free-music-280961"
+      ],
+      "category": "neutral",
+      "subtitle": "Voider is breathing"
     }
   ],
   "tag_elements": {
@@ -409,7 +539,15 @@
       "item.dstest.season_1": "Season 1 Portal Igniter",
       "biome.dstest.spizdili": "Spizdili",
       "advancements.lux_tobi_pizda.descr": "Lux Tobi Pizda",
-      "advancements.lux_tobi_pizda.title": "Lux Tobi Pizda"
+      "advancements.lux_tobi_pizda.title": "Lux Tobi Pizda",
+      "entity.dstest.voider": "Voider",
+      "item.dstest.voider_spawn_egg": "Voider Spawn Egg",
+      "subtitles.breathingvoider": "voider is breathing",
+      "subtitles.walkingvoider": "something is coming",
+      "subtitles.voiderwalking": "Something is coming",
+      "subtitles.voiderbreathing": "Voider is breathing",
+      "item.dstest.erik_lover_mining_7008_spawn_egg": "_ErikLoveMining7008_ Spawn Egg",
+      "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_"
     },
     "ru_ru": {
       "block.dstest.dreamygrass": "Dreamy grass",
@@ -429,7 +567,15 @@
       "item.dstest.season_1": "Season 1 Portal Igniter",
       "biome.dstest.spizdili": "Spizdili",
       "advancements.lux_tobi_pizda.descr": "Lux Tobi Pizda",
-      "advancements.lux_tobi_pizda.title": "Lux Tobi Pizda"
+      "advancements.lux_tobi_pizda.title": "Lux Tobi Pizda",
+      "entity.dstest.voider": "Voider",
+      "item.dstest.voider_spawn_egg": "Voider Spawn Egg",
+      "subtitles.breathingvoider": "voider is breathing",
+      "subtitles.walkingvoider": "something is coming",
+      "subtitles.voiderwalking": "Something is coming",
+      "subtitles.voiderbreathing": "Voider is breathing",
+      "item.dstest.erik_lover_mining_7008_spawn_egg": "_ErikLoveMining7008_ Spawn Egg",
+      "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_"
     }
   },
   "metadata": {
@@ -440,15 +586,18 @@
       "src/main/java/net/mcreator/dstest/init/DstestModParticleTypes.java",
       "src/main/java/net/mcreator/dstest/init/DstestModBlocks.java",
       "src/main/java/net/mcreator/dstest/init/DstestModItems.java",
-      "src/main/java/net/mcreator/dstest/DstestMod.java",
-      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/dstest/init/DstestModEntityRenderers.java",
+      "src/main/java/net/mcreator/dstest/init/DstestModEntities.java",
+      "src/main/resources/assets/dstest/sounds.json",
       "src/main/java/net/mcreator/dstest/init/DstestModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/resources/dstest.mixins.json",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/dstest/DstestMod.java",
       "src/main/java/net/mcreator/dstest/init/DstestModSounds.java",
-      "src/main/resources/assets/dstest/sounds.json",
-      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java",
-      "src/main/resources/pack.mcmeta"
+      "src/main/resources/dstest.mixins.json",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/dstest/init/DstestModModels.java",
+      "src/main/java/net/mcreator/dstest/network/DstestModVariables.java"
     ]
   },
   "foldersRoot": {

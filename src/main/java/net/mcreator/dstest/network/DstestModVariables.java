@@ -157,6 +157,7 @@ public class DstestModVariables {
 		public boolean IsAnyBodyInDream1 = false;
 		public boolean IsAnyBodyInDream2 = false;
 		public boolean IsAnyBodyInDream3 = false;
+		public boolean IsAnyBodyInServer1Dream = false;
 
 		public static MapVariables load(CompoundTag tag, HolderLookup.Provider lookupProvider) {
 			MapVariables data = new MapVariables();
@@ -168,6 +169,7 @@ public class DstestModVariables {
 			IsAnyBodyInDream1 = nbt.getBoolean("IsAnyBodyInDream1");
 			IsAnyBodyInDream2 = nbt.getBoolean("IsAnyBodyInDream2");
 			IsAnyBodyInDream3 = nbt.getBoolean("IsAnyBodyInDream3");
+			IsAnyBodyInServer1Dream = nbt.getBoolean("IsAnyBodyInServer1Dream");
 		}
 
 		@Override
@@ -175,6 +177,7 @@ public class DstestModVariables {
 			nbt.putBoolean("IsAnyBodyInDream1", IsAnyBodyInDream1);
 			nbt.putBoolean("IsAnyBodyInDream2", IsAnyBodyInDream2);
 			nbt.putBoolean("IsAnyBodyInDream3", IsAnyBodyInDream3);
+			nbt.putBoolean("IsAnyBodyInServer1Dream", IsAnyBodyInServer1Dream);
 			return nbt;
 		}
 

@@ -16,5 +16,13 @@
   "item.dstest.season_1": "Season 1 Portal Igniter",
   "biome.dstest.spizdili": "Spizdili",
   "advancements.lux_tobi_pizda.descr": "Lux Tobi Pizda",
-  "advancements.lux_tobi_pizda.title": "Lux Tobi Pizda"
+  "advancements.lux_tobi_pizda.title": "Lux Tobi Pizda",
+  "entity.dstest.voider": "Voider",
+  "item.dstest.voider_spawn_egg": "Voider Spawn Egg",
+  "subtitles.breathingvoider": "voider is breathing",
+  "subtitles.walkingvoider": "something is coming",
+  "subtitles.voiderwalking": "Something is coming",
+  "subtitles.voiderbreathing": "Voider is breathing",
+  "item.dstest.erik_lover_mining_7008_spawn_egg": "_ErikLoveMining7008_ Spawn Egg",
+  "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_"
 }

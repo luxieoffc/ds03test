@@ -6,5 +6,23 @@
         "stream": false
       }
     ]
+  },
+  "voiderwalking": {
+    "subtitle": "subtitles.voiderwalking",
+    "sounds": [
+      {
+        "name": "dstest:skeleton-construction-steps",
+        "stream": false
+      }
+    ]
+  },
+  "voiderbreathing": {
+    "subtitle": "subtitles.voiderbreathing",
+    "sounds": [
+      {
+        "name": "dstest:haunting-monster-breath-sound-8-vol-004-by-alesiadavina-royalty-free-music-280961",
+        "stream": false
+      }
+    ]
   }
 }
