@@ -471,6 +471,47 @@
           "src/main/java/net/mcreator/dstest/procedures/ErikLoverMining7008EntityDiesProcedure.java"
         ]
       }
+    },
+    {
+      "name": "XxCreationOfElytraXxEntityDies",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "xx_creation_of_elytra_xx_entity_dies",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/XxCreationOfElytraXxEntityDiesProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "XxCreationOfElytraXx",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "xx_creation_of_elytra_xx",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/dstest/client/renderer/XxCreationOfElytraXxRenderer.java",
+          "src/main/java/net/mcreator/dstest/entity/XxCreationOfElytraXxEntity.java",
+          "src/main/resources/assets/dstest/models/item/xx_creation_of_elytra_xx_spawn_egg.json",
+          "src/main/resources/data/dstest/neoforge/biome_modifier/xx_creation_of_elytra_xx_biome_modifier.json"
+        ]
+      }
+    },
+    {
+      "name": "SummonElytraBoss",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "summon_elytra_boss",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/dstest/procedures/SummonElytraBossProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -543,6 +584,14 @@
       ],
       "category": "master",
       "subtitle": ""
+    },
+    {
+      "name": "creationofelytra",
+      "files": [
+        "elytracreation"
+      ],
+      "category": "master",
+      "subtitle": ""
     }
   ],
   "tag_elements": {
@@ -586,7 +635,10 @@
       "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_",
       "item.dstest.eriks_pick_axe.description_0": "Эта кирка пренадлежала \"ему\"",
       "item.dstest.eriks_pick_axe": "Eriks PickAxe",
-      "subtitles.erikbossfight": ""
+      "subtitles.erikbossfight": "",
+      "subtitles.creationofelytra": "",
+      "item.dstest.xx_creation_of_elytra_xx_spawn_egg": "Xx_CreationOfElytra_xX Spawn Egg",
+      "entity.dstest.xx_creation_of_elytra_xx": "Xx_CreationOfElytra_xX"
     },
     "ru_ru": {
       "block.dstest.dreamygrass": "Dreamy grass",
@@ -617,7 +669,10 @@
       "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_",
       "item.dstest.eriks_pick_axe.description_0": "Эта кирка пренадлежала \"ему\"",
       "item.dstest.eriks_pick_axe": "Eriks PickAxe",
-      "subtitles.erikbossfight": ""
+      "subtitles.erikbossfight": "",
+      "subtitles.creationofelytra": "",
+      "item.dstest.xx_creation_of_elytra_xx_spawn_egg": "Xx_CreationOfElytra_xX Spawn Egg",
+      "entity.dstest.xx_creation_of_elytra_xx": "Xx_CreationOfElytra_xX"
     }
   },
   "metadata": {

@@ -32,5 +32,13 @@
         "stream": false
       }
     ]
+  },
+  "creationofelytra": {
+    "sounds": [
+      {
+        "name": "dstest:elytracreation",
+        "stream": false
+      }
+    ]
   }
 }

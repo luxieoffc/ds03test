@@ -36,6 +36,7 @@ public class DstestModTabs {
 			tabData.accept(DstestModItems.SEASON_1.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.SPAWN_EGGS) {
 			tabData.accept(DstestModItems.VOIDER_SPAWN_EGG.get());
+			tabData.accept(DstestModItems.XX_CREATION_OF_ELYTRA_XX_SPAWN_EGG.get());
 		}
 	}
 }

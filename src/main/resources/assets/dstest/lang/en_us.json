@@ -27,5 +27,8 @@
   "entity.dstest.erik_lover_mining_7008": "_ErikLoveMining7008_",
   "item.dstest.eriks_pick_axe.description_0": "Эта кирка пренадлежала \"ему\"",
   "item.dstest.eriks_pick_axe": "Eriks PickAxe",
-  "subtitles.erikbossfight": ""
+  "subtitles.erikbossfight": "",
+  "subtitles.creationofelytra": "",
+  "item.dstest.xx_creation_of_elytra_xx_spawn_egg": "Xx_CreationOfElytra_xX Spawn Egg",
+  "entity.dstest.xx_creation_of_elytra_xx": "Xx_CreationOfElytra_xX"
 }

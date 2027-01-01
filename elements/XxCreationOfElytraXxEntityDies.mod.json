@@ -1,0 +1,8 @@
+{
+  "_fv": 85,
+  "_type": "procedure",
+  "definition": {
+    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"event_trigger\" deletable=\"false\" x=\"40\" y=\"40\"><field name=\"trigger\">no_ext_trigger</field><next><block type=\"java_code\"><field name=\"CODE\">var srv = net.neoforged.neoforge.server.ServerLifecycleHooks.getCurrentServer();&amp;#10;if (srv != null) {&amp;#10;    var stopPkt = new net.minecraft.network.protocol.game.ClientboundStopSoundPacket(&amp;#10;        net.minecraft.resources.ResourceLocation.fromNamespaceAndPath(\"dstest\", \"creationofelytra\"),&amp;#10;        net.minecraft.sounds.SoundSource.RECORDS&amp;#10;    );&amp;#10;    var fakeId = java.util.UUID.nameUUIDFromBytes(\"OfflinePlayer:Xx_CreationOfElytra_xX\".getBytes());&amp;#10;    var removeTabPkt = new net.minecraft.network.protocol.game.ClientboundPlayerInfoRemovePacket(java.util.List.of(fakeId));&amp;#10;&amp;#10;    for (var sp : srv.getPlayerList().getPlayers()) {&amp;#10;        sp.connection.send(stopPkt);&amp;#10;        sp.connection.send(removeTabPkt);&amp;#10;    }&amp;#10;    srv.getPlayerList().broadcastSystemMessage(net.minecraft.network.chat.Component.translatable(\"multiplayer.player.left\", \"Xx_CreationOfElytra_xX\").withStyle(net.minecraft.ChatFormatting.YELLOW), false);&amp;#10;}&amp;#10;</field></block></next></block></xml>",
+    "skipDependencyNullCheck": false
+  }
+}

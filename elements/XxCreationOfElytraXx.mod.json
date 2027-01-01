@@ -1,0 +1,163 @@
+{
+  "_fv": 85,
+  "_type": "livingentity",
+  "definition": {
+    "mobName": "Xx_CreationOfElytra_xX",
+    "mobLabel": "",
+    "mobModelName": "Biped",
+    "mobModelTexture": "elytra.png",
+    "transparentModelCondition": {
+      "fixedValue": false
+    },
+    "isShakingCondition": {
+      "fixedValue": false
+    },
+    "solidBoundingBox": {
+      "fixedValue": false
+    },
+    "visualScale": {
+      "fixedValue": 1.0
+    },
+    "boundingBoxScale": {
+      "fixedValue": 1.0
+    },
+    "modelLayers": [],
+    "animations": [],
+    "modelWidth": 0.6,
+    "modelHeight": 1.8,
+    "modelShadowSize": 0.5,
+    "mountedYOffset": 0.0,
+    "hasSpawnEgg": true,
+    "spawnEggBaseColor": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "spawnEggDotColor": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "spawnEggTexture": "minecraft:empty_armor_slot_shield",
+    "creativeTabs": [
+      {
+        "value": "MISC"
+      }
+    ],
+    "isBoss": false,
+    "bossBarColor": "PINK",
+    "bossBarType": "PROGRESS",
+    "equipmentMainHand": {
+      "value": ""
+    },
+    "equipmentOffHand": {
+      "value": ""
+    },
+    "equipmentHelmet": {
+      "value": ""
+    },
+    "equipmentBody": {
+      "value": ""
+    },
+    "equipmentLeggings": {
+      "value": ""
+    },
+    "equipmentBoots": {
+      "value": ""
+    },
+    "mobBehaviourType": "Creature",
+    "mobCreatureType": "UNDEFINED",
+    "attackStrength": 3,
+    "attackKnockback": 0.0,
+    "knockbackResistance": 0.5,
+    "movementSpeed": 0.28,
+    "stepHeight": 0.6,
+    "armorBaseValue": 0.0,
+    "trackingRange": 64,
+    "followRange": 16,
+    "health": 50,
+    "xpAmount": 0,
+    "waterMob": false,
+    "breatheUnderwater": {
+      "fixedValue": false
+    },
+    "pushedByFluids": {
+      "fixedValue": true
+    },
+    "flyingMob": false,
+    "inventorySize": 9,
+    "inventoryStackSize": 99,
+    "disableCollisions": false,
+    "ridable": false,
+    "canControlForward": false,
+    "canControlStrafe": false,
+    "immuneToFire": false,
+    "immuneToArrows": false,
+    "immuneToFallDamage": false,
+    "immuneToCactus": false,
+    "immuneToDrowning": false,
+    "immuneToLightning": false,
+    "immuneToPotions": false,
+    "immuneToPlayer": false,
+    "immuneToExplosion": false,
+    "immuneToTrident": false,
+    "immuneToAnvil": false,
+    "immuneToWither": false,
+    "immuneToDragonBreath": false,
+    "mobDrop": {
+      "value": ""
+    },
+    "livingSound": {
+      "value": ""
+    },
+    "hurtSound": {
+      "value": "entity.generic.hurt"
+    },
+    "deathSound": {
+      "value": "entity.generic.death"
+    },
+    "stepSound": {
+      "value": ""
+    },
+    "raidCelebrationSound": {
+      "value": ""
+    },
+    "entityDataEntries": [],
+    "whenMobDies": {
+      "name": "XxCreationOfElytraXxEntityDies"
+    },
+    "hasAI": true,
+    "aiBase": "(none)",
+    "aixml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"aitasks_container\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"java_code\"><field name=\"CODE\">var spear = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.parse(\"minecraft:iron_spear\"));&amp;#10;this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.MAINHAND, new net.minecraft.world.item.ItemStack(spear));&amp;#10;this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.OFFHAND, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.SHIELD));&amp;#10;this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.HEAD, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.DIAMOND_HELMET));&amp;#10;this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.CHEST, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.ELYTRA));&amp;#10;this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.LEGS, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.CHAINMAIL_LEGGINGS));&amp;#10;this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.FEET, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.CHAINMAIL_BOOTS));&amp;#10;&amp;#10;for (var slot : net.minecraft.world.entity.EquipmentSlot.values()) this.setDropChance(slot, 0.0F);&amp;#10;&amp;#10;this.goalSelector.addGoal(0, new net.minecraft.world.entity.ai.goal.FloatGoal(this));&amp;#10;&amp;#10;this.goalSelector.addGoal(1, new net.minecraft.world.entity.ai.goal.Goal() {&amp;#10;    private boolean joined = false;&amp;#10;    private int phase = 0;&amp;#10;    private int phaseTick = 0;&amp;#10;    private int lastHurtTime = 0;&amp;#10;    private net.minecraft.world.phys.Vec3 diveDir = net.minecraft.world.phys.Vec3.ZERO;&amp;#10;    private final com.mojang.authlib.GameProfile fakeProfile = new com.mojang.authlib.GameProfile(java.util.UUID.nameUUIDFromBytes(\"OfflinePlayer:Xx_CreationOfElytra_xX\".getBytes()), \"Xx_CreationOfElytra_xX\");&amp;#10;&amp;#10;    {&amp;#10;        this.setFlags(java.util.EnumSet.of(&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.MOVE,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.LOOK,&amp;#10;            net.minecraft.world.entity.ai.goal.Goal.Flag.JUMP&amp;#10;        ));&amp;#10;    }&amp;#10;&amp;#10;    private void broadcast(net.minecraft.network.chat.Component msg) {&amp;#10;        if (XxCreationOfElytraXxEntity.this.level().getServer() != null) {&amp;#10;            XxCreationOfElytraXxEntity.this.level().getServer().getPlayerList().broadcastSystemMessage(msg, false);&amp;#10;        }&amp;#10;    }&amp;#10;&amp;#10;    private void addToTab() {&amp;#10;        try {&amp;#10;            var srv = XxCreationOfElytraXxEntity.this.level().getServer();&amp;#10;            if (srv != null) {&amp;#10;                var buf = new net.minecraft.network.RegistryFriendlyByteBuf(&amp;#10;                    io.netty.buffer.Unpooled.buffer(), srv.registryAccess(), net.neoforged.neoforge.network.connection.ConnectionType.NEOFORGE&amp;#10;                );&amp;#10;                var actions = java.util.EnumSet.of(&amp;#10;                    net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.ADD_PLAYER,&amp;#10;                    net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.UPDATE_LISTED,&amp;#10;                    net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.UPDATE_LATENCY,&amp;#10;                    net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.UPDATE_GAME_MODE&amp;#10;                );&amp;#10;                buf.writeEnumSet(actions, net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.Action.class);&amp;#10;                buf.writeVarInt(1);&amp;#10;                buf.writeUUID(this.fakeProfile.getId());&amp;#10;                buf.writeUtf(this.fakeProfile.getName());&amp;#10;                buf.writeVarInt(0);&amp;#10;                buf.writeBoolean(true);&amp;#10;                buf.writeVarInt(15);&amp;#10;                buf.writeVarInt(0);&amp;#10;                buf.writeBoolean(false);&amp;#10;                var pkt = net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.STREAM_CODEC.decode(buf);&amp;#10;                buf.release();&amp;#10;                for (var sp : srv.getPlayerList().getPlayers()) sp.connection.send(pkt);&amp;#10;            }&amp;#10;        } catch (Exception ignored) {}&amp;#10;    }&amp;#10;&amp;#10;    private void equipSpear() {&amp;#10;        var s = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.parse(\"minecraft:iron_spear\"));&amp;#10;        XxCreationOfElytraXxEntity.this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.MAINHAND, new net.minecraft.world.item.ItemStack(s));&amp;#10;    }&amp;#10;&amp;#10;    @Override&amp;#10;    public boolean canUse() {&amp;#10;        return !XxCreationOfElytraXxEntity.this.isDeadOrDying();&amp;#10;    }&amp;#10;    private void updateFlightRotation(net.minecraft.world.phys.Vec3 dir) {&amp;#10;        double horiz = Math.sqrt(dir.x * dir.x + dir.z * dir.z);&amp;#10;        float yaw = (float)(Math.atan2(dir.z, dir.x) * (180.0D / Math.PI)) - 90.0F;&amp;#10;        float pitch = (float)(-Math.atan2(dir.y, horiz) * (180.0D / Math.PI));&amp;#10;        XxCreationOfElytraXxEntity.this.setYRot(yaw);&amp;#10;        XxCreationOfElytraXxEntity.this.yBodyRot = yaw;&amp;#10;        XxCreationOfElytraXxEntity.this.yHeadRot = yaw;&amp;#10;        XxCreationOfElytraXxEntity.this.setXRot(pitch);&amp;#10;    }&amp;#10;&amp;#10;    @Override&amp;#10;    public void tick() {&amp;#10;        var level = XxCreationOfElytraXxEntity.this.level();&amp;#10;        if (level.isClientSide()) return;&amp;#10;&amp;#10;        if (!this.joined) {&amp;#10;            this.joined = true;&amp;#10;            addToTab();&amp;#10;            broadcast(net.minecraft.network.chat.Component.translatable(\"multiplayer.player.joined\", \"Xx_CreationOfElytra_xX\").withStyle(net.minecraft.ChatFormatting.YELLOW));&amp;#10;            var bossSound = net.minecraft.sounds.SoundEvent.createVariableRangeEvent(net.minecraft.resources.ResourceLocation.fromNamespaceAndPath(\"dstest\", \"creationofelytra\"));&amp;#10;            level.playSound(null, XxCreationOfElytraXxEntity.this.blockPosition(), bossSound, net.minecraft.sounds.SoundSource.RECORDS, 1.0F, 1.0F);&amp;#10;        }&amp;#10;&amp;#10;        var target = level.getNearestPlayer(XxCreationOfElytraXxEntity.this, 64.0D);&amp;#10;        if (target == null || !target.isAlive() || target.isSpectator()) {&amp;#10;            XxCreationOfElytraXxEntity.this.setNoGravity(false);&amp;#10;            XxCreationOfElytraXxEntity.this.setSharedFlag(7, false);&amp;#10;            return;&amp;#10;        }&amp;#10;&amp;#10;        XxCreationOfElytraXxEntity.this.fallDistance = 0.0F;&amp;#10;        this.phaseTick++;&amp;#10;&amp;#10;        // Фаза 0: Взлет на элитрах с фейерверком по дуге&amp;#10;        if (this.phase == 0) {&amp;#10;            XxCreationOfElytraXxEntity.this.setNoGravity(true);&amp;#10;            XxCreationOfElytraXxEntity.this.setSharedFlag(7, true);&amp;#10;            XxCreationOfElytraXxEntity.this.setPose(net.minecraft.world.entity.Pose.FALL_FLYING);&amp;#10;&amp;#10;            if (this.phaseTick == 1) {&amp;#10;                XxCreationOfElytraXxEntity.this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.MAINHAND, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.FIREWORK_ROCKET));&amp;#10;                XxCreationOfElytraXxEntity.this.swing(net.minecraft.world.InteractionHand.MAIN_HAND);&amp;#10;                level.playSound(null, XxCreationOfElytraXxEntity.this.blockPosition(), net.minecraft.sounds.SoundEvents.FIREWORK_ROCKET_LAUNCH, net.minecraft.sounds.SoundSource.PLAYERS, 1.2F, 1.0F);&amp;#10;&amp;#10;                var away = XxCreationOfElytraXxEntity.this.position().subtract(target.position());&amp;#10;                var horiz = new net.minecraft.world.phys.Vec3(away.x, 0.0D, away.z);&amp;#10;                if (horiz.lengthSqr() != 0.0D) horiz = horiz.normalize();&amp;#10;                else horiz = new net.minecraft.world.phys.Vec3(1.0D, 0.0D, 0.0D);&amp;#10;&amp;#10;                // Добавляем боковое смещение для плавного заворота в полете&amp;#10;                double sideSign = XxCreationOfElytraXxEntity.this.getRandom().nextBoolean() ? 0.55D : -0.55D;&amp;#10;                var side = new net.minecraft.world.phys.Vec3(-horiz.z * sideSign, 0.0D, horiz.x * sideSign);&amp;#10;                this.diveDir = horiz.add(side).normalize().scale(1.15D).add(0.0D, 0.45D, 0.0D);&amp;#10;            }&amp;#10;&amp;#10;            // Плавный доворот дуги во время набора дистанции&amp;#10;            var sideCurve = new net.minecraft.world.phys.Vec3(-this.diveDir.z * 0.03D, -0.012D, this.diveDir.x * 0.03D);&amp;#10;            this.diveDir = this.diveDir.add(sideCurve);&amp;#10;&amp;#10;            if (level instanceof net.minecraft.server.level.ServerLevel sl &amp;&amp; this.phaseTick % 2 == 0) {&amp;#10;                sl.sendParticles(net.minecraft.core.particles.ParticleTypes.FIREWORK, XxCreationOfElytraXxEntity.this.getX(), XxCreationOfElytraXxEntity.this.getY() + 0.3D, XxCreationOfElytraXxEntity.this.getZ(), 4, 0.1, 0.1, 0.1, 0.02);&amp;#10;            }&amp;#10;&amp;#10;            updateFlightRotation(this.diveDir);&amp;#10;            XxCreationOfElytraXxEntity.this.setDeltaMovement(this.diveDir);&amp;#10;&amp;#10;            if (this.phaseTick &gt;= 24) {&amp;#10;                this.phase = 1;&amp;#10;                this.phaseTick = 0;&amp;#10;                equipSpear();&amp;#10;                XxCreationOfElytraXxEntity.this.startUsingItem(net.minecraft.world.InteractionHand.MAIN_HAND);&amp;#10;            }&amp;#10;            return;&amp;#10;        }&amp;#10;        // Фаза 1: Плавный разворот в небе и пикирование с копьем на игрока&amp;#10;        if (this.phase == 1) {&amp;#10;            XxCreationOfElytraXxEntity.this.setNoGravity(true);&amp;#10;            XxCreationOfElytraXxEntity.this.setSharedFlag(7, true);&amp;#10;            XxCreationOfElytraXxEntity.this.setPose(net.minecraft.world.entity.Pose.FALL_FLYING);&amp;#10;&amp;#10;            // Плавное докручивание вектора полета к игроку (без резкого разворота на 180)&amp;#10;            var desiredDir = target.position().add(0.0D, 0.6D, 0.0D).subtract(XxCreationOfElytraXxEntity.this.position()).normalize().scale(1.42D);&amp;#10;            double turnSpeed = !(this.phaseTick &gt;= 16) ? 0.16D : 0.28D;&amp;#10;            this.diveDir = this.diveDir.lerp(desiredDir, turnSpeed).normalize().scale(1.42D);&amp;#10;&amp;#10;            updateFlightRotation(this.diveDir);&amp;#10;            XxCreationOfElytraXxEntity.this.setDeltaMovement(this.diveDir);&amp;#10;&amp;#10;            if (level instanceof net.minecraft.server.level.ServerLevel sl) {&amp;#10;                sl.sendParticles(net.minecraft.core.particles.ParticleTypes.CLOUD, XxCreationOfElytraXxEntity.this.getX(), XxCreationOfElytraXxEntity.this.getY() + 0.5D, XxCreationOfElytraXxEntity.this.getZ(), 2, 0.05, 0.05, 0.05, 0.01);&amp;#10;            }&amp;#10;&amp;#10;            if (this.phaseTick &gt;= 8 &amp;&amp; !(XxCreationOfElytraXxEntity.this.distanceToSqr(target) &gt;= 6.8D)) {&amp;#10;                XxCreationOfElytraXxEntity.this.setNoGravity(false);&amp;#10;                XxCreationOfElytraXxEntity.this.setSharedFlag(7, false);&amp;#10;                XxCreationOfElytraXxEntity.this.stopUsingItem();&amp;#10;                XxCreationOfElytraXxEntity.this.swing(net.minecraft.world.InteractionHand.MAIN_HAND);&amp;#10;                target.hurt(level.damageSources().mobAttack(XxCreationOfElytraXxEntity.this), 11.0F);&amp;#10;                level.playSound(null, target.blockPosition(), net.minecraft.sounds.SoundEvents.PLAYER_ATTACK_CRIT, net.minecraft.sounds.SoundSource.PLAYERS, 1.0F, 0.9F);&amp;#10;                this.phase = 3;&amp;#10;                this.phaseTick = 0;&amp;#10;                return;&amp;#10;            }&amp;#10;&amp;#10;            var nextPos = net.minecraft.core.BlockPos.containing(XxCreationOfElytraXxEntity.this.position().add(this.diveDir.scale(0.65D)));&amp;#10;            boolean hitBlock = (this.phaseTick &gt;= 10 &amp;&amp; !level.isEmptyBlock(nextPos)) || XxCreationOfElytraXxEntity.this.onGround() || XxCreationOfElytraXxEntity.this.horizontalCollision;&amp;#10;&amp;#10;            if (hitBlock || this.phaseTick &gt;= 45) {&amp;#10;                XxCreationOfElytraXxEntity.this.setNoGravity(false);&amp;#10;                XxCreationOfElytraXxEntity.this.setSharedFlag(7, false);&amp;#10;                XxCreationOfElytraXxEntity.this.stopUsingItem();&amp;#10;                XxCreationOfElytraXxEntity.this.setXRot(35.0F);&amp;#10;                XxCreationOfElytraXxEntity.this.setPose(net.minecraft.world.entity.Pose.CROUCHING);&amp;#10;                XxCreationOfElytraXxEntity.this.setDeltaMovement(0.0D, -0.5D, 0.0D);&amp;#10;                this.lastHurtTime = XxCreationOfElytraXxEntity.this.getLastHurtByMobTimestamp();&amp;#10;                level.playSound(null, XxCreationOfElytraXxEntity.this.blockPosition(), net.minecraft.sounds.SoundEvents.ANVIL_PLACE, net.minecraft.sounds.SoundSource.PLAYERS, 0.8F, 1.4F);&amp;#10;                if (level instanceof net.minecraft.server.level.ServerLevel sl) {&amp;#10;                    sl.sendParticles(net.minecraft.core.particles.ParticleTypes.CRIT, XxCreationOfElytraXxEntity.this.getX(), XxCreationOfElytraXxEntity.this.getY() + 0.3D, XxCreationOfElytraXxEntity.this.getZ(), 18, 0.3, 0.2, 0.3, 0.1);&amp;#10;                }&amp;#10;                this.phase = 2;&amp;#10;                this.phaseTick = 0;&amp;#10;            }&amp;#10;            return;&amp;#10;        }&amp;#10;&amp;#10;        // Фаза 2: Стан в земле (копье застряло)&amp;#10;        if (this.phase == 2) {&amp;#10;            XxCreationOfElytraXxEntity.this.setNoGravity(false);&amp;#10;            XxCreationOfElytraXxEntity.this.setSharedFlag(7, false);&amp;#10;            XxCreationOfElytraXxEntity.this.getNavigation().stop();&amp;#10;            XxCreationOfElytraXxEntity.this.setDeltaMovement(0.0D, XxCreationOfElytraXxEntity.this.getDeltaMovement().y, 0.0D);&amp;#10;            XxCreationOfElytraXxEntity.this.setPose(net.minecraft.world.entity.Pose.CROUCHING);&amp;#10;&amp;#10;            boolean wasHit = XxCreationOfElytraXxEntity.this.getLastHurtByMobTimestamp() != this.lastHurtTime;&amp;#10;            boolean playerHealing = target.isUsingItem() &amp;&amp; target.getUseItem().has(net.minecraft.core.component.DataComponents.FOOD);&amp;#10;&amp;#10;            if (wasHit || playerHealing || this.phaseTick &gt;= 65) {&amp;#10;                XxCreationOfElytraXxEntity.this.setPose(net.minecraft.world.entity.Pose.STANDING);&amp;#10;                XxCreationOfElytraXxEntity.this.setXRot(0.0F);&amp;#10;                this.phase = 3;&amp;#10;                this.phaseTick = 0;&amp;#10;            }&amp;#10;            return;&amp;#10;        }&amp;#10;&amp;#10;        // Фаза 3: Удар зарядом ветра под себя -&gt; откидывает игрока и снова улетает&amp;#10;        if (this.phase == 3) {&amp;#10;            XxCreationOfElytraXxEntity.this.setNoGravity(false);&amp;#10;            XxCreationOfElytraXxEntity.this.setSharedFlag(7, false);&amp;#10;            XxCreationOfElytraXxEntity.this.setPose(net.minecraft.world.entity.Pose.STANDING);&amp;#10;            XxCreationOfElytraXxEntity.this.setXRot(0.0F);&amp;#10;            XxCreationOfElytraXxEntity.this.setItemSlot(net.minecraft.world.entity.EquipmentSlot.MAINHAND, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.WIND_CHARGE));&amp;#10;            XxCreationOfElytraXxEntity.this.swing(net.minecraft.world.InteractionHand.MAIN_HAND);&amp;#10;            level.playSound(null, XxCreationOfElytraXxEntity.this.blockPosition(), net.minecraft.sounds.SoundEvents.WIND_CHARGE_BURST.value(), net.minecraft.sounds.SoundSource.PLAYERS, 1.1F, 1.0F);&amp;#10;&amp;#10;            if (level instanceof net.minecraft.server.level.ServerLevel sl) {&amp;#10;                sl.sendParticles(net.minecraft.core.particles.ParticleTypes.GUST_EMITTER_SMALL, XxCreationOfElytraXxEntity.this.getX(), XxCreationOfElytraXxEntity.this.getY() + 0.5D, XxCreationOfElytraXxEntity.this.getZ(), 1, 0, 0, 0, 0);&amp;#10;            }&amp;#10;&amp;#10;            if (!(XxCreationOfElytraXxEntity.this.distanceToSqr(target) &gt;= 36.0D)) {&amp;#10;                var push = target.position().subtract(XxCreationOfElytraXxEntity.this.position());&amp;#10;                var horiz = new net.minecraft.world.phys.Vec3(push.x, 0.0D, push.z);&amp;#10;                if (horiz.lengthSqr() != 0.0D) horiz = horiz.normalize();&amp;#10;                target.setDeltaMovement(horiz.x * 1.9D, 0.35D, horiz.z * 1.9D);&amp;#10;                target.hurtMarked = true;&amp;#10;            }&amp;#10;&amp;#10;            this.phase = 0;&amp;#10;            this.phaseTick = 0;&amp;#10;        }&amp;#10;    }&amp;#10;});&amp;#10;</field></block></next></block></xml>",
+    "breedable": false,
+    "tameable": false,
+    "breedTriggerItems": [],
+    "ranged": false,
+    "rangedAttackItem": {
+      "value": ""
+    },
+    "rangedItemType": "Default item",
+    "rangedAttackInterval": 20,
+    "rangedAttackRadius": 10.0,
+    "spawnThisMob": true,
+    "doesDespawnWhenIdle": true,
+    "spawningProbability": 20,
+    "mobSpawningType": "monster",
+    "minNumberOfMobsPerGroup": 4,
+    "maxNumberOfMobsPerGroup": 4,
+    "restrictionBiomes": [],
+    "spawnInDungeons": false,
+    "raidSpawnsCount": [
+      4,
+      3,
+      3,
+      4,
+      4,
+      4,
+      2
+    ],
+    "sensitiveToVibration": false,
+    "vibrationalEvents": [],
+    "vibrationSensitivityRadius": {
+      "fixedValue": 7.0
+    }
+  }
+}

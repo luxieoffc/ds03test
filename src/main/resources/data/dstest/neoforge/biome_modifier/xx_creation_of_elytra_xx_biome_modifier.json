@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "spawners": {
+    "type": "dstest:xx_creation_of_elytra_xx",
+    "weight": 20,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}
